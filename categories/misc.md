@@ -1,0 +1,270 @@
+# Misc & Triage (unsorted)
+
+_262 repos · sorted by stars desc_
+
+[← back to index](../README.md)
+
+- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) — Master programming by recreating your favorite technologies from scratch. · Markdown · ★506361
+- [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) — Curated list of project-based tutorials · ★266809
+- [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) — 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings · JavaScript · ★196004
+- [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) — Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting. · Batchfile · ★176576
+- [airbnb/javascript](https://github.com/airbnb/javascript) — JavaScript Style Guide · JavaScript · ★148117
+- [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) — Coding articles to level up your development skills · JavaScript · ★127942
+- [iptv-org/iptv](https://github.com/iptv-org/iptv) — Collection of publicly available IPTV channels from all over the world · TypeScript · ★116570
+- [microsoft/TypeScript](https://github.com/microsoft/TypeScript) — TypeScript is a superset of JavaScript that compiles to clean JavaScript output. · TypeScript · ★108985
+- [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) — Papers from the computer science community to read and discuss. · Shell · ★106599
+- [mtdvio/every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) — A collection of (mostly) technical things every software developer should know about · ★99345
+- [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) — 24 Lessons, 12 Weeks, Get Started as a Web Developer · JavaScript · ★95814
+- [ryanmcdermott/clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) — Clean Code concepts adapted for JavaScript · JavaScript · ★94385
+- [florinpop17/app-ideas](https://github.com/florinpop17/app-ideas) — A Collection of application ideas which can be used to improve your coding skills. · ★94357
+- [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) — Design patterns implemented in Java · Java · ★94046
+- [elastic/elasticsearch](https://github.com/elastic/elasticsearch) — Free and Open Source, Distributed, RESTful Search Engine · Java · ★76757
+- [twitter/the-algorithm](https://github.com/twitter/the-algorithm) — Source code for the X Recommendation Algorithm · Scala · ★73340
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) — 🗂 The perfect Front-End Checklist for modern websites and meticulous developers · ★72743
+- [hakimel/reveal.js](https://github.com/hakimel/reveal.js) — The HTML Presentation Framework · JavaScript · ★71317
+- [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) — Ghidra is a software reverse engineering (SRE) framework · Java · ★68944
+- [leonardomso/33-js-concepts](https://github.com/leonardomso/33-js-concepts) — 📜 33 JavaScript concepts every developer should know. · JavaScript · ★66470
+- [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) — All Algorithms implemented in Java · Java · ★65727
+- [lydiahallie/javascript-questions](https://github.com/lydiahallie/javascript-questions) — A long list of (advanced) JavaScript questions, and their explanations :sparkles:   · ★65323
+- [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) — Truly independent web browser · C++ · ★63596
+- [nocodb/nocodb](https://github.com/nocodb/nocodb) — 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative · TypeScript · ★63139
+- [lodash/lodash](https://github.com/lodash/lodash) — A modern JavaScript utility library delivering modularity, performance, & extras. · JavaScript · ★61235
+- [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) — A list of cool features of Git and GitHub. · ★57100
+- [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) — 🚀✨ Help beginners to contribute to open source projects · ★54222
+- [maybe-finance/maybe](https://github.com/maybe-finance/maybe) — The personal finance app for everyone · Ruby · ★54144
+- [prettier/prettier](https://github.com/prettier/prettier) — Prettier is an opinionated code formatter. · JavaScript · ★51878
+- [google/guava](https://github.com/google/guava) — Google core libraries for Java · Java · ★51487
+- [DefinitelyTyped/DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) — The repository for high quality TypeScript type definitions. · TypeScript · ★51248
+- [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) — ⭐️  Companies that don't have a broken hiring process · JavaScript · ★50768
+- [penpot/penpot](https://github.com/penpot/penpot) — Penpot: The open-source design tool for design and code collaboration · Clojure · ★48565
+- [type-challenges/type-challenges](https://github.com/type-challenges/type-challenges) — Collection of TypeScript type challenges with online judge · TypeScript · ★48136
+- [dypsilon/frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) — Manually curated collection of resources for frontend web developers. · ★46819
+- [google/zx](https://github.com/google/zx) — A tool for writing better scripts · JavaScript · ★45516
+- [meteor/meteor](https://github.com/meteor/meteor) — Meteor, the JavaScript App Platform · JavaScript · ★44782
+- [janhq/jan](https://github.com/janhq/jan) — Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. · TypeScript · ★42712
+- [HeyPuter/puter](https://github.com/HeyPuter/puter) — 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable. · JavaScript · ★41915
+- [remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs) — Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies · JavaScript · ★40427
+- [google/styleguide](https://github.com/google/styleguide) — Style guides for Google-originated open-source projects · HTML · ★39336
+- [ant-design/ant-design-pro](https://github.com/ant-design/ant-design-pro) — 👨🏻‍💻👩🏻‍💻 Use Ant Design like a Pro! · TypeScript · ★38287
+- [vlang/v](https://github.com/vlang/v) — Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library dependencies. Supports automatic C => V translation. https://vlang.io · V · ★37609
+- [umami-software/umami](https://github.com/umami-software/umami) — Umami is a modern, privacy-focused analytics platform. An open-source alternative to Google Analytics, Mixpanel and Amplitude. · TypeScript · ★36896
+- [date-fns/date-fns](https://github.com/date-fns/date-fns) — ⏳ Modern JavaScript date utility library ⌛️ · TypeScript · ★36576
+- [Dokploy/dokploy](https://github.com/Dokploy/dokploy) — Open Source Alternative to Vercel, Netlify and Heroku. · TypeScript · ★34305
+- [TheAlgorithms/JavaScript](https://github.com/TheAlgorithms/JavaScript) — Algorithms and Data Structures implemented in JavaScript for beginners, following best practices. · JavaScript · ★34182
+- [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) — A browser automation framework and ecosystem. · Java · ★34125
+- [medusajs/medusa](https://github.com/medusajs/medusa) — The world's most flexible commerce platform. · TypeScript · ★34010
+- [floating-ui/floating-ui](https://github.com/floating-ui/floating-ui) — A JavaScript library to position floating elements and create interactions for them. · TypeScript · ★32603
+- [niklasvh/html2canvas](https://github.com/niklasvh/html2canvas) — Screenshots with JavaScript · TypeScript · ★31867
+- [alpinejs/alpine](https://github.com/alpinejs/alpine) — A rugged, minimal framework for composing JavaScript behavior in your markup.  · HTML · ★31625
+- [symfony/symfony](https://github.com/symfony/symfony) — The Symfony PHP framework · PHP · ★31060
+- [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) — Automated auditing, performance metrics, and best practices for the web. · JavaScript · ★30256
+- [wesbos/JavaScript30](https://github.com/wesbos/JavaScript30) — 30 Day Vanilla JS Challenge · HTML · ★29141
+- [immerjs/immer](https://github.com/immerjs/immer) — Create the next immutable state by mutating the current one · JavaScript · ★28940
+- [voideditor/void](https://github.com/voideditor/void) — — · TypeScript · ★28797
+- [imthenachoman/How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) — An evolving how-to guide for securing a Linux server. · ★27603
+- [HumanSignal/label-studio](https://github.com/HumanSignal/label-studio) — Label Studio is a multi-type data labeling and annotation tool with standardized output format · TypeScript · ★27443
+- [jashkenas/underscore](https://github.com/jashkenas/underscore) — JavaScript's utility _ belt · JavaScript · ★27335
+- [eslint/eslint](https://github.com/eslint/eslint) — Find and fix problems in your JavaScript code. · JavaScript · ★27252
+- [Infisical/infisical](https://github.com/Infisical/infisical) — Infisical is the open-source platform for secrets, certificates, and privileged access management. · TypeScript · ★27082
+- [actualbudget/actual](https://github.com/actualbudget/actual) — A local-first personal finance app · TypeScript · ★26684
+- [nilbuild/driver.js](https://github.com/nilbuild/driver.js) — A lightweight, dependency-free JavaScript library for guiding user focus across the page. · TypeScript · ★25686
+- [alibaba/fastjson](https://github.com/alibaba/fastjson) — FASTJSON 2.0.x has been released, faster and more secure, recommend you upgrade. · Java · ★25645
+- [zloirock/core-js](https://github.com/zloirock/core-js) — Standard Library · JavaScript · ★25498
+- [dimsemenov/PhotoSwipe](https://github.com/dimsemenov/PhotoSwipe) — JavaScript image gallery for mobile and desktop, modular, framework independent · JavaScript · ★25179
+- [highlightjs/highlight.js](https://github.com/highlightjs/highlight.js) — JavaScript syntax highlighter with language auto-detection and zero dependencies. · JavaScript · ★24926
+- [EnterpriseQualityCoding/FizzBuzzEnterpriseEdition](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition) — FizzBuzz Enterprise Edition is a no-nonsense implementation of FizzBuzz made by serious businessmen for serious business purposes. · Java · ★23667
+- [pedronauck/docz](https://github.com/pedronauck/docz) — ✍ It has never been so easy to document your things! · TypeScript · ★23602
+- [dracula/dracula-theme](https://github.com/dracula/dracula-theme) — 🧛🏻‍♂️ One theme. All platforms. · ★23480
+- [wandb/openui](https://github.com/wandb/openui) — OpenUI let's you describe UI using your imagination, then see it rendered live. · TypeScript · ★22341
+- [PHPMailer/PHPMailer](https://github.com/PHPMailer/PHPMailer) — The classic email sending library for PHP · PHP · ★22161
+- [sveltejs/kit](https://github.com/sveltejs/kit) — web development, streamlined · JavaScript · ★20536
+- [petkaantonov/bluebird](https://github.com/petkaantonov/bluebird) — :bird: :zap: Bluebird is a full featured promise library with unmatched performance. · JavaScript · ★20518
+- [ourongxing/newsnow](https://github.com/ourongxing/newsnow) — Elegant reading of real-time and hottest news · TypeScript · ★20430
+- [krisk/Fuse](https://github.com/krisk/Fuse) — Lightweight fuzzy-search, in JavaScript · JavaScript · ★20280
+- [KaTeX/KaTeX](https://github.com/KaTeX/KaTeX) — Fast math typesetting for the web. · TypeScript · ★20109
+- [triton-lang/triton](https://github.com/triton-lang/triton) — Development repository for the Triton language and compiler · MLIR · ★19300
+- [amark/gun](https://github.com/amark/gun) — An open source cybersecurity protocol for syncing decentralized graph data. · JavaScript · ★19050
+- [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint) — 📓 Lint commit messages · TypeScript · ★18558
+- [dexteryy/spellbook-of-modern-webdev](https://github.com/dexteryy/spellbook-of-modern-webdev) — A Big Picture, Thesaurus, and Taxonomy of Modern JavaScript Web Development · ★17823
+- [aframevr/aframe](https://github.com/aframevr/aframe) — :a: Web framework for building virtual reality experiences. · JavaScript · ★17541
+- [docusealco/docuseal](https://github.com/docusealco/docuseal) — Open source DocuSign alternative. Create, fill, and sign digital documents ✍️ · Ruby · ★17006
+- [omnivore-app/omnivore](https://github.com/omnivore-app/omnivore) — Omnivore is a complete, open source read-it-later solution for people who like reading. · TypeScript · ★16086
+- [amplication/amplication](https://github.com/amplication/amplication) — Amplication brings order to the chaos of large-scale software development by creating Golden Paths for developers - streamlined workflows that drive consistency, enable high-quality code practices, simplify onboarding, and accelerate standardized delivery across teams. · TypeScript · ★16005
+- [jeromeetienne/AR.js](https://github.com/jeromeetienne/AR.js) — Efficient Augmented Reality for the Web - 60fps on mobile! · HTML · ★15804
+- [kleampa/not-paid](https://github.com/kleampa/not-paid) — Client did not pay? Add opacity to the body tag and decrease it every day until their site completely fades away · JavaScript · ★15587
+- [uuidjs/uuid](https://github.com/uuidjs/uuid) — Generate RFC-compliant UUIDs in JavaScript · TypeScript · ★15288
+- [felipefialho/frontend-challenges](https://github.com/felipefialho/frontend-challenges) — A public list of open-source challenges from companies around the world · ★15037
+- [google/A2UI](https://github.com/google/A2UI) — — · TypeScript · ★15032
+- [hapijs/hapi](https://github.com/hapijs/hapi) — The Simple, Secure Framework Developers Trust · JavaScript · ★14786
+- [Effect-TS/effect](https://github.com/Effect-TS/effect) — Build production-ready applications in TypeScript · TypeScript · ★14419
+- [marko-js/marko](https://github.com/marko-js/marko) — A declarative, HTML-based language that makes building web apps fun · JavaScript · ★14375
+- [dexie/Dexie.js](https://github.com/dexie/Dexie.js) — A Minimalistic Wrapper for IndexedDB · TypeScript · ★14328
+- [xpipe-io/xpipe](https://github.com/xpipe-io/xpipe) — Access your entire server infrastructure from your local desktop · Java · ★14104
+- [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) — Smooth scroll at it should be · TypeScript · ★13966
+- [google/WebFundamentals](https://github.com/google/WebFundamentals) — Former git repo for WebFundamentals on developers.google.com · JavaScript · ★13880
+- [kysely-org/kysely](https://github.com/kysely-org/kysely) — A type-safe TypeScript SQL query builder · TypeScript · ★13879
+- [QwikDev/partytown](https://github.com/QwikDev/partytown) — Relocate resource intensive third-party scripts off of the main thread and into a web worker. 🎉 · TypeScript · ★13698
+- [rabbitmq/rabbitmq-server](https://github.com/rabbitmq/rabbitmq-server) — Open source RabbitMQ: core server and tier 1 (built-in) plugins · JavaScript · ★13675
+- [shikijs/shiki](https://github.com/shikijs/shiki) — A beautiful yet powerful syntax highlighter · TypeScript · ★13399
+- [digininja/DVWA](https://github.com/digininja/DVWA) — Damn Vulnerable Web Application (DVWA) · PHP · ★13139
+- [dream-num/univer](https://github.com/dream-num/univer) — Univer is a full-stack framework for creating and editing spreadsheets / word processor / presentation on both web and server. · TypeScript · ★13098
+- [hotwired/stimulus](https://github.com/hotwired/stimulus) — A modest JavaScript framework for the HTML you already have · TypeScript · ★13051
+- [PlasmoHQ/plasmo](https://github.com/PlasmoHQ/plasmo) — 🧩 The Browser Extension Framework · TypeScript · ★13047
+- [barbajs/barba](https://github.com/barbajs/barba) — Create badass, fluid and smooth transitions between your website’s pages · TypeScript · ★12934
+- [debezium/debezium](https://github.com/debezium/debezium) — Change data capture for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues. · Java · ★12757
+- [openlayers/openlayers](https://github.com/openlayers/openlayers) — OpenLayers · JavaScript · ★12450
+- [loverajoel/jstips](https://github.com/loverajoel/jstips) — This is about useful JS tips! · ★12443
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — — · TypeScript · ★12118
+- [nostr-protocol/nostr](https://github.com/nostr-protocol/nostr) — a truly censorship-resistant alternative to Twitter that has a chance of working · ★11381
+- [jhy/jsoup](https://github.com/jhy/jsoup) — jsoup: the Java HTML parser, built for HTML editing, cleaning, scraping, and XSS safety. · Java · ★11365
+- [GoogleChromeLabs/quicklink](https://github.com/GoogleChromeLabs/quicklink) — ⚡️Faster subsequent page-loads by prefetching in-viewport links during idle time · JavaScript · ★11245
+- [jaredpalmer/razzle](https://github.com/jaredpalmer/razzle) — ✨ Create server-rendered universal JavaScript applications with no configuration · JavaScript · ★11042
+- [nitrojs/nitro](https://github.com/nitrojs/nitro) — Next Generation Server Toolkit. Create web servers with everything you need and deploy them wherever you prefer. · TypeScript · ★10862
+- [mathjax/MathJax](https://github.com/mathjax/MathJax) — Beautiful and accessible math in all browsers · JavaScript · ★10840
+- [triggerdotdev/jsonhero-web](https://github.com/triggerdotdev/jsonhero-web) — JSON Hero is an open-source, beautiful JSON explorer for the web that lets you browse, search and navigate your JSON files at speed. 🚀. Built with 💜 by the Trigger.dev team. · TypeScript · ★10741
+- [CollabCodeTech/backend-challenges](https://github.com/CollabCodeTech/backend-challenges) — A public list of open-source challenges from jobs around the world · ★9925
+- [cloudflare/moltworker](https://github.com/cloudflare/moltworker) — Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers · TypeScript · ★9903
+- [evolus/pencil](https://github.com/evolus/pencil) — The Pencil Project's unique mission is to build a free and opensource tool for making diagrams and GUI prototyping that everyone can use.  · JavaScript · ★9781
+- [lukeed/clsx](https://github.com/lukeed/clsx) — A tiny (239B) utility for constructing `className` strings conditionally. · JavaScript · ★9779
+- [pastelsky/bundlephobia](https://github.com/pastelsky/bundlephobia) — 🏋️ Find out the cost of adding a new frontend dependency to your project · TypeScript · ★9517
+- [nuejs/nue](https://github.com/nuejs/nue) — Fastest way to build modern websites · JavaScript · ★8835
+- [ariakit/ariakit](https://github.com/ariakit/ariakit) — Toolkit with accessible components, styles, and examples for your next web app · TypeScript · ★8562
+- [opencart/opencart](https://github.com/opencart/opencart) — A free shopping cart system. OpenCart is an open source PHP-based online e-commerce solution. · PHP · ★8125
+- [styled-system/styled-system](https://github.com/styled-system/styled-system) — ⬢ Style props for rapid UI development · JavaScript · ★7867
+- [zumerlab/snapdom](https://github.com/zumerlab/snapdom) — High-performance engine for capturing, modifying, and converting DOM elements into any format. · JavaScript · ★7792
+- [Ripple-TS/ripple](https://github.com/Ripple-TS/ripple) — the elegant TypeScript UI framework · JavaScript · ★7370
+- [os-js/OS.js](https://github.com/os-js/OS.js) — OS.js - JavaScript Web Desktop Platform · JavaScript · ★7066
+- [jonasstrehle/supercookie](https://github.com/jonasstrehle/supercookie) — ⚠️ Browser fingerprinting via favicon! · HTML · ★7052
+- [MikeMcl/bignumber.js](https://github.com/MikeMcl/bignumber.js) — A JavaScript library for arbitrary-precision decimal and non-decimal arithmetic  · JavaScript · ★7000
+- [metagrover/ES6-for-humans](https://github.com/metagrover/ES6-for-humans) — A kickstarter guide to writing ES6 · ★6992
+- [miantiao-me/Sink](https://github.com/miantiao-me/Sink) — ⚡ A Simple / Speedy / Secure Link Shortener with Analytics, 100% run on Cloudflare. · Vue · ★6727
+- [elastic/eui](https://github.com/elastic/eui) — Elastic UI Framework 🙌 · TypeScript · ★6296
+- [apache/camel](https://github.com/apache/camel) — Apache Camel is an open source integration framework that empowers you to quickly and easily integrate various systems consuming or producing data. · Java · ★6214
+- [angus-c/just](https://github.com/angus-c/just) — A library of dependency-free JavaScript utilities that do just one thing. · JavaScript · ★6206
+- [module-federation/module-federation-examples](https://github.com/module-federation/module-federation-examples) — Implementation examples of module federation , by the creators of module federation · JavaScript · ★6126
+- [apptension/developer-handbook](https://github.com/apptension/developer-handbook) — An opinionated guide on how to become a professional Web/Mobile App Developer. · ★5962
+- [openpgpjs/openpgpjs](https://github.com/openpgpjs/openpgpjs) — OpenPGP implementation for JavaScript · JavaScript · ★5948
+- [ractivejs/ractive](https://github.com/ractivejs/ractive) — Next-generation DOM manipulation · JavaScript · ★5921
+- [GoogleChrome/samples](https://github.com/GoogleChrome/samples) — A repo containing samples tied to new functionality in each release of Google Chrome. · JavaScript · ★5883
+- [remeda/remeda](https://github.com/remeda/remeda) — A utility library for JavaScript and TypeScript. · TypeScript · ★5375
+- [unkeyed/unkey](https://github.com/unkeyed/unkey) — The Developer Platform for Modern APIs · TypeScript · ★5324
+- [plotly/falcon](https://github.com/plotly/falcon) — Free, open-source SQL client for Windows and Mac 🦅 · JavaScript · ★5096
+- [javascriptdata/danfojs](https://github.com/javascriptdata/danfojs) — Danfo.js is an open source, JavaScript library providing high performance, intuitive, and easy to use data structures for manipulating and processing structured data. · TypeScript · ★5049
+- [sindresorhus/eslint-plugin-unicorn](https://github.com/sindresorhus/eslint-plugin-unicorn) — More than 100 powerful ESLint rules · JavaScript · ★5028
+- [sodiray/radash](https://github.com/sodiray/radash) — Functional utility library - modern, simple, typed, powerful · TypeScript · ★4846
+- [mustache-dev/Mario-Kart-3.js](https://github.com/mustache-dev/Mario-Kart-3.js) — — · JavaScript · ★4579
+- [geoserver/geoserver](https://github.com/geoserver/geoserver) — Official GeoServer repository · Java · ★4360
+- [johnlindquist/kit](https://github.com/johnlindquist/kit) — Script Kit. Automate Anything. · TypeScript · ★4189
+- [kentcdodds/match-sorter](https://github.com/kentcdodds/match-sorter) — Simple, expected, and deterministic best-match sorting of an array in JavaScript · TypeScript · ★4098
+- [ts-essentials/ts-essentials](https://github.com/ts-essentials/ts-essentials) — All essential TypeScript types in one place 🤙 · TypeScript · ★4061
+- [vercel-labs/zero-native](https://github.com/vercel-labs/zero-native) — Build desktop + mobile apps with Zig and web UI · Zig · ★4024
+- [helidon-io/helidon](https://github.com/helidon-io/helidon) — Java libraries for writing microservices · Java · ★3790
+- [fireship-io/fireship.io](https://github.com/fireship-io/fireship.io) — Build and ship your app faster  https://fireship.io · Svelte · ★3762
+- [fomantic/Fomantic-UI](https://github.com/fomantic/Fomantic-UI) — Fomantic-UI is the official community fork of Semantic-UI · JavaScript · ★3753
+- [amilajack/reading](https://github.com/amilajack/reading) — A list of computer-science readings I recommend · ★3583
+- [andywer/threads.js](https://github.com/andywer/threads.js) — 🧵 Make web workers & worker threads as simple as a function call. · TypeScript · ★3524
+- [thomaspark/gridgarden](https://github.com/thomaspark/gridgarden) — A game for learning CSS grid layout 🥕 · JavaScript · ★3375
+- [jakearchibald/idb-keyval](https://github.com/jakearchibald/idb-keyval) — A super-simple-small promise-based keyval store implemented with IndexedDB · TypeScript · ★3189
+- [rocicorp/mono](https://github.com/rocicorp/mono) — 99% of Queries in Zero Milliseconds · TypeScript · ★3188
+- [diced/zipline](https://github.com/diced/zipline) — A ShareX/file upload server that is easy to use, packed with features, and with an easy setup! · TypeScript · ★3186
+- [Kanaries/graphic-walker](https://github.com/Kanaries/graphic-walker) — An open source alternative to Tableau. Embeddable visual analytic · TypeScript · ★3153
+- [apache/pdfbox](https://github.com/apache/pdfbox) — Mirror of Apache PDFBox · Java · ★3066
+- [gruns/ImmortalDB](https://github.com/gruns/ImmortalDB) — :nut_and_bolt: A relentless key-value store for the browser. · JavaScript · ★3062
+- [toss/slash](https://github.com/toss/slash) — A collection of TypeScript/JavaScript packages to build high-quality web services. · JavaScript · ★2971
+- [rtivital/omatsuri](https://github.com/rtivital/omatsuri) — PWA with 12 open source frontend focused tools · TypeScript · ★2967
+- [krasimir/navigo](https://github.com/krasimir/navigo) — A simple vanilla JavaScript router. · TypeScript · ★2830
+- [nksaraf/vinxi](https://github.com/nksaraf/vinxi) — The Full Stack JavaScript SDK · JavaScript · ★2794
+- [bikeshaving/crank](https://github.com/bikeshaving/crank) — The Just JavaScript UI Framework · TypeScript · ★2791
+- [bucket4j/bucket4j](https://github.com/bucket4j/bucket4j) — Java rate limiting library based on token-bucket algorithm. · Java · ★2756
+- [wesbos/dad-jokes](https://github.com/wesbos/dad-jokes) — dad jokes · ★2719
+- [CVEProject/cvelistV5](https://github.com/CVEProject/cvelistV5) — CVE cache of the official CVE List in CVE JSON 5 format · ★2709
+- [kentcdodds/kentcdodds.com](https://github.com/kentcdodds/kentcdodds.com) — My personal website · MDX · ★2488
+- [huggingface/huggingface.js](https://github.com/huggingface/huggingface.js) — Use Hugging Face with JavaScript · TypeScript · ★2419
+- [metafloor/bwip-js](https://github.com/metafloor/bwip-js) — Barcode Writer in Pure JavaScript · JavaScript · ★2376
+- [arifszn/gitprofile](https://github.com/arifszn/gitprofile) — 🚀 Create and publish a dynamic portfolio by just providing your GitHub username. · TypeScript · ★2255
+- [proj4js/proj4js](https://github.com/proj4js/proj4js) — JavaScript library to transform coordinates from one coordinate system to another, including datum transformations · JavaScript · ★2221
+- [ascorbic/unpic-img](https://github.com/ascorbic/unpic-img) — Multi-framework responsive image component · TypeScript · ★2048
+- [sqorn/sqorn](https://github.com/sqorn/sqorn) — A Javascript library for building SQL queries · JavaScript · ★1862
+- [runsidekick/sidekick](https://github.com/runsidekick/sidekick) — Sidekick is no longer in service · Java · ★1604
+- [bjornharrtell/jsts](https://github.com/bjornharrtell/jsts) — JavaScript Topology Suite · JavaScript · ★1553
+- [jshttp/cookie](https://github.com/jshttp/cookie) — HTTP server cookie parsing and serialization · TypeScript · ★1481
+- [supermedium/superframe](https://github.com/supermedium/superframe) — :package: A super collection of A-Frame components. · JavaScript · ★1411
+- [github-education-resources/GitHubGraduation-2022](https://github.com/github-education-resources/GitHubGraduation-2022) — Join the GitHub Graduation Yearbook and "walk the stage" on June 11. · ★1406
+- [jsreport/jsreport](https://github.com/jsreport/jsreport) — javascript based business reporting platform :rocket: · JavaScript · ★1312
+- [easelinc/tourist](https://github.com/easelinc/tourist) — Simple, flexible tours for your app · CoffeeScript · ★1225
+- [openlayers/ol-cesium](https://github.com/openlayers/ol-cesium) — OpenLayers - Cesium integration · TypeScript · ★1140
+- [orangehrm/orangehrm](https://github.com/orangehrm/orangehrm) — OrangeHRM is a comprehensive Human Resource Management (HRM) System that captures  all the essential functionalities required for any enterprise.  · PHP · ★1063
+- [ThatOpen/engine_web-ifc](https://github.com/ThatOpen/engine_web-ifc) — Reading and writing IFC files with Javascript, at native speeds. · TypeScript · ★966
+- [juxtopposed/realtimecolors](https://github.com/juxtopposed/realtimecolors) — Real-time UI Colorpicking Tool. See your favorite colors of choice for a website in real time. · ★922
+- [ImperialCollegeLondon/FLT](https://github.com/ImperialCollegeLondon/FLT) — Ongoing Lean formalisation of the proof of Fermat's Last Theorem · Lean · ★896
+- [dracula/dracula-ui](https://github.com/dracula/dracula-ui) — :vampire: A dark-first collection of UI patterns and components. · TypeScript · ★872
+- [mdn/data](https://github.com/mdn/data) — This repository contains general data for Web technologies · JavaScript · ★777
+- [rapidsai/cuvs](https://github.com/rapidsai/cuvs) — cuVS - a library for vector search and clustering on the GPU · Cuda · ★764
+- [xxczaki/oji](https://github.com/xxczaki/oji) — (◕‿◕) Text Emoticons Maker · JavaScript · ★732
+- [anuraghazra/Verly.js](https://github.com/anuraghazra/Verly.js) — :red_circle::wavy_dash::large_blue_circle::wavy_dash::black_circle: Easy to integrate Verlet physics engine. :link:  · JavaScript · ★705
+- [zehfernandes/wordnote](https://github.com/zehfernandes/wordnote) — A simple and elegant notebook to write new words and discover their meanings and synonyms https://wordnote.app · JavaScript · ★689
+- [ThatOpen/engine_components](https://github.com/ThatOpen/engine_components) — — · TypeScript · ★656
+- [xchwarze/Cain](https://github.com/xchwarze/Cain) — Password recovery tool for Microsoft Operating Systems. It allows easy recovery of various kind of passwords by sniffing the network, cracking encrypted passwords using Dictionary, Brute-Force and Cryptanalysis attacks and more! · Batchfile · ★638
+- [craftedbygc/taxi](https://github.com/craftedbygc/taxi) — Taxi is a 🤏 small and 🐊 snappy js library for adding slick PJAX navigation and beautiful transitions to your website. · JavaScript · ★632
+- [calvinmetcalf/catiline](https://github.com/calvinmetcalf/catiline) — JavaScript library to take the pain out of web workers. · JavaScript · ★586
+- [documents4j/documents4j](https://github.com/documents4j/documents4j) — documents4j is a Java library for converting documents into another document format · Rich Text Format · ★586
+- [milesmcc/a17t](https://github.com/milesmcc/a17t) — An atomic design toolkit for pragmatists · JavaScript · ★505
+- [photopea/UTIF.js](https://github.com/photopea/UTIF.js) — Fast and advanced TIFF decoder · JavaScript · ★497
+- [component/escape-html](https://github.com/component/escape-html) — Escape string for use in HTML · JavaScript · ★488
+- [OpenNative/open-native](https://github.com/OpenNative/open-native) — Open Native brings cross-platform communities together to help them collaborate and strengthen each other through development diversity. · Java · ★485
+- [apache/camel-examples](https://github.com/apache/camel-examples) — Apache Camel Examples · Java · ★477
+- [seikichi/tiff.js](https://github.com/seikichi/tiff.js) — tiff.js is a port of LibTIFF by compiling the LibTIFF C code with Emscripten. · TypeScript · ★433
+- [loadingio/loading-bar](https://github.com/loadingio/loading-bar) — Flexible, light weighted and super fast Progress Bar Library · LiveScript · ★424
+- [locationtech/geogig](https://github.com/locationtech/geogig) — GeoGig project · Java · ★414
+- [kevin-powell/space-tourism](https://github.com/kevin-powell/space-tourism) — A collaboration between Frontend Mentor, Scrimba, and Kevin Powell · HTML · ★358
+- [mjackson/multipart-parser](https://github.com/mjackson/multipart-parser) — A fast, efficient parser for multipart streams in any JavaScript environment · TypeScript · ★349
+- [wesbos/who-blue](https://github.com/wesbos/who-blue) — A browser extension to separate lords from peasants · JavaScript · ★340
+- [ngageoint/geopackage-js](https://github.com/ngageoint/geopackage-js) — GeoPackage JavaScript Library · TypeScript · ★331
+- [PatrickJS/everyone-ssn-usa](https://github.com/PatrickJS/everyone-ssn-usa) — releasing everyone's SSN and the hacks used to acquire them  · JavaScript · ★319
+- [thednp/svg-path-commander](https://github.com/thednp/svg-path-commander) — 🛹 Typescript tools for advanced processing of SVG path data. · TypeScript · ★290
+- [wesbos/bg-remover](https://github.com/wesbos/bg-remover) — 100% client side background remover · TypeScript · ★282
+- [frameable/el](https://github.com/frameable/el) — Minimal JavaScript application framework / WebComponents base class · JavaScript · ★278
+- [ngi-nix/summer-of-nix](https://github.com/ngi-nix/summer-of-nix) — Summer of Nix is a coordinated effort to support selected free and open source software projects, by making them available on NixOS · HTML · ★269
+- [ragingwind/learning-pwa](https://github.com/ragingwind/learning-pwa) — Learning Progressive Web Apps step by step · ★266
+- [orange-framework/orange-js](https://github.com/orange-framework/orange-js) — A full-stack JavaScript framework for Cloudflare's developer platform · TypeScript · ★265
+- [image-js/tiff](https://github.com/image-js/tiff) — TIFF image decoder written entirely in JavaScript · TypeScript · ★219
+- [OSGeo/libgeotiff](https://github.com/OSGeo/libgeotiff) — Official repository of the libgeotiff project · HTML · ★218
+- [xmlui-org/xmlui](https://github.com/xmlui-org/xmlui) — A framework for building user interfaces declaratively, with XML markup and flexible theming · TypeScript · ★211
+- [locationtech/udig-platform](https://github.com/locationtech/udig-platform) — uDig parent project containing all core components.  More plugins can be found in community repos: http://github.com/uDig-Community · Java · ★201
+- [ivan-dalmet/smart-swatch](https://github.com/ivan-dalmet/smart-swatch) — Small app to generate Smart Swatch with no pain · JavaScript · ★174
+- [mjackson/file-storage](https://github.com/mjackson/file-storage) — Key/value storage for JavaScript File objects · TypeScript · ★148
+- [w3c/w3c.github.io](https://github.com/w3c/w3c.github.io) — w3c.github.io · HTML · ★147
+- [blaiti/Wallety](https://github.com/blaiti/Wallety) — Wallety is a budget tracker for personal finance and budget planning. · JavaScript · ★143
+- [fanoframework/fano](https://github.com/fanoframework/fano) — Pascal web application framework · Pascal · ★115
+- [altogic/altogic-js](https://github.com/altogic/altogic-js) — Javascript client for Altogic. · TypeScript · ★106
+- [directwebremoting/dwr](https://github.com/directwebremoting/dwr) — Direct Web Remoting - Easy Ajax for Java · Java · ★103
+- [ngageoint/tiff-java](https://github.com/ngageoint/tiff-java) — Tagged Image File Format Java Library · Java · ★82
+- [lklima/gnome](https://github.com/lklima/gnome) — — · TypeScript · ★81
+- [alineai18/website](https://github.com/alineai18/website) — My website with aplus ❤️ · PHP · ★75
+- [xmtplabs/converse-app](https://github.com/xmtplabs/converse-app) — ARCHIVED. For the latest info, see https://convos.org/. · TypeScript · ★73
+- [jh3y/osaka-card](https://github.com/jh3y/osaka-card) — — · TypeScript · ★65
+- [utilForever/computer-graphics-study](https://github.com/utilForever/computer-graphics-study) — Computer Graphics Study Group that operates in seasons · ★61
+- [aslihanturkdonmez/PatiPati](https://github.com/aslihanturkdonmez/PatiPati) — — · JavaScript · ★58
+- [oslabs-beta/sVelocity](https://github.com/oslabs-beta/sVelocity) — — · JavaScript · ★55
+- [stadline/svg-flatten](https://github.com/stadline/svg-flatten) — Turns SVG shapes (polygon, polyline, rect, g) into SVG paths. It can merge groups and apply transforms. · JavaScript · ★53
+- [sudheersuri/public-transportation-mobile-application](https://github.com/sudheersuri/public-transportation-mobile-application) — — · JavaScript · ★47
+- [helidon-io/helidon-build-tools](https://github.com/helidon-io/helidon-build-tools) — Build tools for the Helidon Project · Java · ★39
+- [vectier/tslombok](https://github.com/vectier/tslombok) — Lombok for TypeScript · TypeScript · ★27
+- [ianturton/geotools-cookbook](https://github.com/ianturton/geotools-cookbook) — — · Java · ★24
+- [Safiullah-97/Safiullah-97-Resturant-Management-System-Reactjs](https://github.com/Safiullah-97/Safiullah-97-Resturant-Management-System-Reactjs) — — · JavaScript · ★20
+- [Rich-Harris/viewbox](https://github.com/Rich-Harris/viewbox) — Pan and zoom the contents of SVG elements, and translate between coordinate systems · JavaScript · ★13
+- [ngageoint/simple-features-proj-java](https://github.com/ngageoint/simple-features-proj-java) — Simple Features Projection Java Library · Java · ★11
+- [robe2/postgis_x3d_viewer](https://github.com/robe2/postgis_x3d_viewer) — PostGIS 2+ X3D viewer utilizing ST_AsX3D, x3dom, html5, jquery (MIRROR) · JavaScript · ★10
+- [SOLA-FAO/clients](https://github.com/SOLA-FAO/clients) — SOLA clients repository · Java · ★6
+- [tinpotnick/packetpeek](https://github.com/tinpotnick/packetpeek) — Web application which can read pcap files and do something useful with them. · JavaScript · ★3
+- [JonnyBurger/speed-warping](https://github.com/JonnyBurger/speed-warping) — — · TypeScript · ★3
+- [immanewel/micro-finance](https://github.com/immanewel/micro-finance) — — · JavaScript · ★1
+- [immanewel/shoping-cart](https://github.com/immanewel/shoping-cart) — The shopping Cart frontend · JavaScript · ★1
+- [mjackson/llhttp](https://github.com/mjackson/llhttp) — Port of http_parser to llparse · ★1
+- [immanewel/srb-front](https://github.com/immanewel/srb-front) — — · JavaScript · ★1
+- [airbnb/visx]( visualization components) — 🐯 visx  · 20808 · ★https://github.com/airbnb/visx
+- [xtekky/gpt4free]( various collection of powerful language models ) — The official gpt4free repository  · https://github.com/xtekky/gpt4free · ★ opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3
+- [juspay/hyperswitch]( PCI compliant ) — Open source, composable payments platform  ·  Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers  · ★ SaaS and Self-host options 
+- [EvanLi/Github-Ranking]( Github仓库排名，每日自动更新) — :star:Github Ranking:star: Github stars and forks ranking list. Github Top100 stars list of different languages. Automatically update daily.  · 11242 · ★https://github.com/EvanLi/Github-Ranking
+
+[← back to index](../README.md)

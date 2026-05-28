@@ -1,0 +1,95 @@
+# React Native & Expo
+
+_87 repos · sorted by stars desc_
+
+[← back to index](../README.md)
+
+- [facebook/react-native](https://github.com/facebook/react-native) — A framework for building native applications using React · C++ · ★125915
+- [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form) — 📋 React Hooks for form state management and validation (Web + React Native) · TypeScript · ★44738
+- [jondot/awesome-react-native](https://github.com/jondot/awesome-react-native) — Awesome React Native components, news, tools, and learning material! · JavaScript · ★35686
+- [react-navigation/react-navigation](https://github.com/react-navigation/react-navigation) — Routing and navigation for React Native and Web apps · TypeScript · ★24465
+- [necolas/react-native-web](https://github.com/necolas/react-native-web) — Cross-platform React UI packages · JavaScript · ★22123
+- [GeekyAnts/NativeBase](https://github.com/GeekyAnts/NativeBase) — Mobile-first, accessible components for React Native & Web to build consistent UI across Android, iOS and Web. · TypeScript · ★20388
+- [infinitered/ignite](https://github.com/infinitered/ignite) — Infinite Red's battle-tested React Native project boilerplate, along with a CLI, component/model generators, and more! 9 years of continuous development and counting. · TypeScript · ★19807
+- [react-native-maps/react-native-maps](https://github.com/react-native-maps/react-native-maps) — React Native Mapview component for iOS + Android · TypeScript · ★15957
+- [tamagui/tamagui](https://github.com/tamagui/tamagui) — Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler. · TypeScript · ★13998
+- [Nozbe/WatermelonDB](https://github.com/Nozbe/WatermelonDB) — 🍉 Reactive & asynchronous database for powerful React and React Native apps ⚡️ · JavaScript · ★11708
+- [software-mansion/react-native-reanimated](https://github.com/software-mansion/react-native-reanimated) — React Native's Animated library reimplemented · TypeScript · ★10864
+- [akveo/react-native-ui-kitten](https://github.com/akveo/react-native-ui-kitten) — :boom: React Native UI Library based on Eva Design System  :new_moon_with_face::sparkles:Dark Mode · TypeScript · ★10679
+- [react-native-camera/react-native-camera](https://github.com/react-native-camera/react-native-camera) — A Camera component for React Native. Also supports barcode scanning! · Java · ★9642
+- [mrousavy/react-native-vision-camera](https://github.com/mrousavy/react-native-vision-camera) — 📸 A powerful, high-performance React Native Camera library. · TypeScript · ★9432
+- [Shopify/react-native-skia](https://github.com/Shopify/react-native-skia) — High-performance React Native Graphics using Skia · TypeScript · ★8382
+- [mrousavy/react-native-mmkv](https://github.com/mrousavy/react-native-mmkv) — ⚡️ The fastest key/value storage for React Native. ~30x faster than AsyncStorage! · TypeScript · ★8366
+- [akveo/kittenTricks](https://github.com/akveo/kittenTricks) — React Native starter kit with over 40 screens and modern Light and Dark theme for creating stunning cross-platform mobile applications. · TypeScript · ★7263
+- [wix/react-native-ui-lib](https://github.com/wix/react-native-ui-lib) — UI Components Library for React Native · TypeScript · ★7130
+- [Shopify/flash-list](https://github.com/Shopify/flash-list) — A better list for React Native · TypeScript · ★7099
+- [software-mansion/react-native-gesture-handler](https://github.com/software-mansion/react-native-gesture-handler) — Declarative API exposing platform native touch and gesture system to React Native. · TypeScript · ★6736
+- [react-native-modal/react-native-modal](https://github.com/react-native-modal/react-native-modal) — An enhanced, animated, customizable Modal for React Native. · TypeScript · ★5660
+- [gluestack/gluestack-ui](https://github.com/gluestack/gluestack-ui) — React & React Native Components & Patterns (copy-paste components & patterns crafted with Tailwind CSS (NativeWind)) · TypeScript · ★5105
+- [react-native-async-storage/async-storage](https://github.com/react-native-async-storage/async-storage) — An asynchronous, persistent, key-value storage system for React Native. · Kotlin · ★5064
+- [nandorojo/moti](https://github.com/nandorojo/moti) — 🐼  The React Native (+ Web) animation library, powered by Reanimated 3. · TypeScript · ★4535
+- [zoontek/react-native-permissions](https://github.com/zoontek/react-native-permissions) — An unified permissions API for React Native on iOS, Android and Windows. · Objective-C++ · ★4363
+- [appwrite/sdk-for-react-native](https://github.com/appwrite/sdk-for-react-native) — [READ ONLY] Official Appwrite React Native SDK 💙 ⚛︎ · TypeScript · ★4279
+- [zoontek/react-native-bootsplash](https://github.com/zoontek/react-native-bootsplash) — 🚀 Show a splash screen during app startup. Hide it when you are ready. · TypeScript · ★4272
+- [nandorojo/solito](https://github.com/nandorojo/solito) — 🧍‍♂️ React Native + Next.js, unified. · TypeScript · ★4086
+- [software-mansion/react-native-screens](https://github.com/software-mansion/react-native-screens) — Native navigation primitives for your React Native app. · TypeScript · ★3671
+- [heroui-inc/heroui-native](https://github.com/heroui-inc/heroui-native) — 📱Beautiful, fast and modern React Native UI library · TypeScript · ★3414
+- [dohooo/react-native-reanimated-carousel](https://github.com/dohooo/react-native-reanimated-carousel) — 🎠 React Native swiper/carousel component, fully implemented using reanimated v2, support to iOS/Android/Web.  (Swiper/Carousel) · TypeScript · ★3391
+- [Shopify/restyle](https://github.com/Shopify/restyle) — A type-enforced system for building UI components in React Native with TypeScript. · TypeScript · ★3388
+- [callstack/react-native-builder-bob](https://github.com/callstack/react-native-builder-bob) — Simple set of CLIs to scaffold and build React Native libraries for different targets · JavaScript · ★3213
+- [galio-org/galio](https://github.com/galio-org/galio) — Galio is a beautifully designed, Free and Open Source React Native Framework · TypeScript · ★3203
+- [airbnb/native-navigation](https://github.com/airbnb/native-navigation) — Native navigation library for React Native applications · Java · ★3120
+- [maxs15/react-native-modalbox](https://github.com/maxs15/react-native-modalbox) — A <Modal/> component for react-native · JavaScript · ★2919
+- [jpudysz/react-native-unistyles](https://github.com/jpudysz/react-native-unistyles) — Level up your React Native StyleSheet · TypeScript · ★2884
+- [anisurrahman072/React-Native-Advanced-Guide](https://github.com/anisurrahman072/React-Native-Advanced-Guide) — React Native Advanced Guide Book (iOS & Android) - Be an Expert in 2024 🔥 · JavaScript · ★2522
+- [nandorojo/dripsy](https://github.com/nandorojo/dripsy) — 🍷 Responsive, unstyled UI primitives for React Native + Web. · TypeScript · ★2167
+- [wcandillon/react-native-redash](https://github.com/wcandillon/react-native-redash) — The React Native Reanimated and Gesture Handler Toolbelt · TypeScript · ★2062
+- [nachos-ui/nachos-ui](https://github.com/nachos-ui/nachos-ui) — Nachos UI is a React Native component library. · JavaScript · ★2056
+- [callstack/repack](https://github.com/callstack/repack) — A webpack-based toolkit to build your React Native application with full support of webpack ecosystem. · TypeScript · ★1901
+- [animatedjs/animated](https://github.com/animatedjs/animated) — Declarative Animations Library for React and React Native · JavaScript · ★1845
+- [react-native-community/discussions-and-proposals](https://github.com/react-native-community/discussions-and-proposals) — Discussions and proposals related to the main React Native project · ★1815
+- [ammarahm-ed/react-native-mmkv-storage](https://github.com/ammarahm-ed/react-native-mmkv-storage) — An ultra fast (0.0002s read/write), small & encrypted mobile key-value storage framework for React Native written in C++ using JSI · C++ · ★1750
+- [adrianhajdin/uber](https://github.com/adrianhajdin/uber) — Build a full-stack Uber Clone Application with Expo’s latest features and lightning-fast edge-ready Postgres database in React Native. · TypeScript · ★1744
+- [Agontuk/react-native-geolocation-service](https://github.com/Agontuk/react-native-geolocation-service) — React native geolocation service for iOS and android · Java · ★1664
+- [Trixieapp/react-virgin](https://github.com/Trixieapp/react-virgin) — The react-native UI Kit you've been looking for. · JavaScript · ★1510
+- [callstack/react-native-slider](https://github.com/callstack/react-native-slider) — React Native component exposing Slider from iOS and SeekBar from Android · TypeScript · ★1419
+- [margelo/react-native-filament](https://github.com/margelo/react-native-filament) — 🐧 A real-time physically based 3D rendering engine for React Native · C++ · ★1339
+- [wcandillon/react-native-webgpu](https://github.com/wcandillon/react-native-webgpu) — React Native implementation of WebGPU using Dawn · TypeScript · ★1117
+- [margelo/react-native-skottie](https://github.com/margelo/react-native-skottie) — ▶️ Efficient lottie animations using Skia's Skottie module · C++ · ★1020
+- [avishayil/react-native-restart](https://github.com/avishayil/react-native-restart) — React Native Package With One Purpose: To Restart Your React Native Project · JavaScript · ★981
+- [callstackincubator/rock](https://github.com/callstackincubator/rock) — Modular toolkit for teams building React Native apps · TypeScript · ★688
+- [FormidableLabs/react-native-owl](https://github.com/FormidableLabs/react-native-owl) — Visual regression testing library for React Native that enables developers to introduce visual regression tests to their apps. · TypeScript · ★687
+- [toystars/react-native-multiple-select](https://github.com/toystars/react-native-multiple-select) — Simple multi-select component for react-native · JavaScript · ★587
+- [mateoguzmana/react-native-fiesta](https://github.com/mateoguzmana/react-native-fiesta) — 🎉 A set of celebration animations powered by @shopify/react-native-skia. Engage more with your users by celebrating in your React Native application. · TypeScript · ★582
+- [ethereum-boilerplate/ethereum-react-native-boilerplate](https://github.com/ethereum-boilerplate/ethereum-react-native-boilerplate) — The ultimate full-stack Ethereum React Native Dapp Boilerplate which gives you maximum flexibility and speed. Feel free to fork and contribute. Although this repo is called "Ethereum Boilerplate" it works with any EVM system! Happy BUIDL!👷‍♂️ · JavaScript · ★548
+- [ospfranco/react-native-quick-sqlite](https://github.com/ospfranco/react-native-quick-sqlite) — Fast SQLite for react-native. · ★478
+- [LegendApp/legend-motion](https://github.com/LegendApp/legend-motion) — Legend Motion is a declarative animations library for React Native, to make it easy to transition between styles without needing to manage animations. · TypeScript · ★443
+- [januslo/react-native-bluetooth-escpos-printer](https://github.com/januslo/react-native-bluetooth-escpos-printer) — React-Native plugin for the bluetooth ESC/POS & TSC printers. · Objective-C · ★393
+- [OvalMoney/react-native-fitness](https://github.com/OvalMoney/react-native-fitness) —  A React Native module to interact with Apple Healthkit and Google Fit. · Java · ★361
+- [FormidableLabs/react-native-zephyr](https://github.com/FormidableLabs/react-native-zephyr) — TailwindCSS-inspired styling library for React Native. · TypeScript · ★344
+- [nandorojo/react-native-anchors](https://github.com/nandorojo/react-native-anchors) — 🦅 Anchor links and scroll-to utilities for React Native (+ Web) · JavaScript · ★343
+- [rendinjast/iconsax-react](https://github.com/rendinjast/iconsax-react) — ICONSAX for React and React Native ✌️ · TypeScript · ★294
+- [wcandillon/eslint-config-react-native-wcandillon](https://github.com/wcandillon/eslint-config-react-native-wcandillon) — ESLint and TypeScript configuration for React Native  · JavaScript · ★259
+- [Blitz-Mobile-Apps/react-native-animated-splash](https://github.com/Blitz-Mobile-Apps/react-native-animated-splash) — React-Native-Animated-Splash-Screen is developed to help the react-native developers in speeding-up their development process. This package leverages the developer from implementing native animations by using our builtin classes for animation with easy to use api, all the animations run on native thread for smooth performance and js is loaded behind the  · Java · ★234
+- [googlemaps/react-native-navigation-sdk](https://github.com/googlemaps/react-native-navigation-sdk) — React Native library (Beta) for bringing Google Navigation SDK to Android and iOS apps using React. · TypeScript · ★218
+- [akveo/react-native-eva-icons](https://github.com/akveo/react-native-eva-icons) — ⭐Eva Icons for React Native · TypeScript · ★205
+- [patrickkabwe/react-native-nitro-text](https://github.com/patrickkabwe/react-native-nitro-text) — A Text component that is much richer and performant for both iOS and Android. · TypeScript · ★201
+- [software-mansion-labs/reanimated-3-playground](https://github.com/software-mansion-labs/reanimated-3-playground) — Playground app – fresh React Native project with preinstalled Reanimated v3 · Java · ★195
+- [react-ui-kit/freebies](https://github.com/react-ui-kit/freebies) — Free UI screens coded using React-Native · JavaScript · ★185
+- [theflutterfactory/React-Native-Tutorials](https://github.com/theflutterfactory/React-Native-Tutorials) — Repo for React Native tutorials from the Flutter Factory YouTube Channel · JavaScript · ★169
+- [oslabs-beta/ProtoNative](https://github.com/oslabs-beta/ProtoNative) — A React Native prototyping tool for developers. · TypeScript · ★154
+- [AzzappApp/react-native-skia-video](https://github.com/AzzappApp/react-native-skia-video) — Video encoding/decoding support for React Native Skia · Java · ★146
+- [Paraboly/react-native-card](https://github.com/Paraboly/react-native-card) — Fully customizable Card View Components for React Native. · TypeScript · ★131
+- [web-ridge/react-native-ridge-navigation](https://github.com/web-ridge/react-native-ridge-navigation) — Simple, performant & type-safe cross platform navigation in React Native / React Native Web · TypeScript · ★124
+- [iam-rohid/react-native-shopping-app](https://github.com/iam-rohid/react-native-shopping-app) — — · TypeScript · ★83
+- [alexandrius/react-native-broken-ui](https://github.com/alexandrius/react-native-broken-ui) — — · JavaScript · ★82
+- [wrappixel/xtreme-react-lite](https://github.com/wrappixel/xtreme-react-lite) — Xtreme React Admin Lite is one of the best React native themes that blends both style and functionality. Moreover, it has tons of customizable page variants and UI elements to choose from which can help you to take your projects to the next level. All the plugins and configurations in this React dashboard template fit together perfectly to create powerful and beautiful admin pages. · JavaScript · ★81
+- [nandorojo/react-native-iconic](https://github.com/nandorojo/react-native-iconic) — 🎨 Iconic icons for React Native (+Web) · TypeScript · ★64
+- [yimankaing/react-native-bluetooth-printer](https://github.com/yimankaing/react-native-bluetooth-printer) — print text and image from react native · Java · ★39
+- [alperengozum/Sleepwell](https://github.com/alperengozum/Sleepwell) — React-Native - Expo - Sleep Cycle Calculator · TypeScript · ★34
+- [howljs/react-native-auto-route](https://github.com/howljs/react-native-auto-route) — React Native Auto Route is a file-based router for React Native CLI · TypeScript · ★32
+- [asgeri85/foodHubApp-ReactNative](https://github.com/asgeri85/foodHubApp-ReactNative) — — · JavaScript · ★27
+- [wcandillon/expo-tutorial](https://github.com/wcandillon/expo-tutorial) — — · TypeScript · ★8
+- [react-ui-kit/dribbble2react]( Shop UI Kit >>) — Transform Dribbble designs to React-Native code  · 2563 · ★https://github.com/react-ui-kit/dribbble2react
+
+[← back to index](../README.md)

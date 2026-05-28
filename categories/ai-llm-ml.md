@@ -1,0 +1,102 @@
+# AI / LLMs / ML
+
+_94 repos · sorted by stars desc_
+
+[← back to index](../README.md)
+
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) — Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞  · TypeScript · ★375273
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · TypeScript · ★190094
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters. · Python · ★184607
+- [deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) — — · Python · ★103641
+- [supabase/supabase](https://github.com/supabase/supabase) — The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. · TypeScript · ★103125
+- [openai/whisper](https://github.com/openai/whisper) — Robust Speech Recognition via Large-Scale Weak Supervision · Python · ★100807
+- [pytorch/pytorch](https://github.com/pytorch/pytorch) — Tensors and Dynamic neural networks in Python with strong GPU acceleration · Python · ★100233
+- [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step · Jupyter Notebook · ★96164
+- [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) — GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use. · C++ · ★77351
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) — 🙌 OpenHands: AI-Driven Development · Python · ★75155
+- [openai/openai-cookbook](https://github.com/openai/openai-cookbook) — Examples and guides for using the OpenAI API · Jupyter Notebook · ★73834
+- [keras-team/keras](https://github.com/keras-team/keras) — Deep Learning for humans · Python · ★64065
+- [pathwaycom/pathway](https://github.com/pathwaycom/pathway) — Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG. · Python · ★63194
+- [meta-llama/llama](https://github.com/meta-llama/llama) — Inference code for Llama models · Python · ★59437
+- [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) — A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. · Rust · ★57793
+- [appwrite/appwrite](https://github.com/appwrite/appwrite) — Appwrite® - complete cloud infrastructure for your web, mobile and AI apps. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime and more · TypeScript · ★56168
+- [xai-org/grok-1](https://github.com/xai-org/grok-1) — Grok open release · Python · ★51689
+- [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) — Port of OpenAI's Whisper model in C/C++ · C++ · ★50216
+- [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) — 12 Weeks, 24 Lessons, AI for All! · Jupyter Notebook · ★47817
+- [twentyhq/twenty](https://github.com/twentyhq/twenty) — The open alternative to Salesforce, designed for AI. · TypeScript · ★47712
+- [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) — Open-Source Frontier Voice AI · Python · ★47499
+- [mudler/LocalAI](https://github.com/mudler/LocalAI) — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. · Go · ★46512
+- [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships) — Summer 2026 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC. · Python · ★44718
+- [colinhacks/zod](https://github.com/colinhacks/zod) — TypeScript-first schema validation with static type inference · TypeScript · ★42805
+- [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) — Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere. · Go · ★41871
+- [DataExpert-io/data-engineer-handbook](https://github.com/DataExpert-io/data-engineer-handbook) — This is a repo with links to everything you'd ever want to learn about data engineering · Jupyter Notebook · ★41467
+- [deepseek-ai/awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration) — Integrate the DeepSeek API into popular software · ★37636
+- [LAION-AI/Open-Assistant](https://github.com/LAION-AI/Open-Assistant) — OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically to do so. · Python · ★37410
+- [microsoft/Data-Science-For-Beginners](https://github.com/microsoft/Data-Science-For-Beginners) — 10 Weeks, 20 Lessons, Data Science for All! · Jupyter Notebook · ★35449
+- [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) — Vane is an AI-powered answering engine. · TypeScript · ★34985
+- [explosion/spaCy](https://github.com/explosion/spaCy) — 💫 Industrial-strength Natural Language Processing (NLP) in Python · Python · ★33616
+- [alibaba/nacos](https://github.com/alibaba/nacos) — an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications. · Java · ★32979
+- [AMAI-GmbH/AI-Expert-Roadmap](https://github.com/AMAI-GmbH/AI-Expert-Roadmap) — Roadmap to becoming an Artificial Intelligence Expert in 2022 · JavaScript · ★31003
+- [lightpanda-io/browser](https://github.com/lightpanda-io/browser) — Lightpanda: the headless browser designed for AI and automation · Zig · ★30646
+- [sunface/rust-course](https://github.com/sunface/rust-course) — 什么？你敢放心的把后背交给 AI? 我赌你不敢，那就来学学 AI 时代最安全的语言吧(Python无法战胜！)。本书拥有全面且深入的讲解、生动贴切的示例、德芙般丝滑的内容，这可能是目前最用心的 Rust 中文学习教程 / Book  · Rust · ★30432
+- [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) — Open Source AI Platform - AI Chat with advanced features that works with every LLM · Python · ★29861
+- [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) — Your Personal AI super intelligence. Private, Simple and extremely powerful. · Rust · ★29181
+- [stanford-oval/storm](https://github.com/stanford-oval/storm) — An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations. · Python · ★28278
+- [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) — Integrate cutting-edge LLM technology quickly and easily into your apps · C# · ★27997
+- [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) — Project N.O.M.A.D, is a self-contained, offline survival computer packed with critical tools, knowledge, and AI to keep you informed and empowered—anytime, anywhere. · TypeScript · ★26414
+- [openai/gpt-2](https://github.com/openai/gpt-2) — Code for the paper "Language Models are Unsupervised Multitask Learners" · Python · ★24884
+- [wesm/pydata-book](https://github.com/wesm/pydata-book) — Materials and IPython notebooks for "Python for Data Analysis" by Wes McKinney, published by O'Reilly Media · Jupyter Notebook · ★24601
+- [toon-format/toon](https://github.com/toon-format/toon) — 🎒 Token-Oriented Object Notation (TOON) – Compact, human-readable, schema-aware JSON for LLM prompts. Spec, benchmarks, TypeScript SDK. · TypeScript · ★24404
+- [nocobase/nocobase](https://github.com/nocobase/nocobase) — NocoBase is an open-source AI + no-code platform for building business systems fast. Instead of generating everything from scratch, AI works on top of production-proven infrastructure and a WYSIWYG no-code interface, so you get both speed and reliability. · TypeScript · ★22558
+- [marimo-team/marimo](https://github.com/marimo-team/marimo) — A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. · Python · ★21209
+- [dyad-sh/dyad](https://github.com/dyad-sh/dyad) — Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it! · TypeScript · ★20449
+- [kortix-ai/suna](https://github.com/kortix-ai/suna) — The Company AI Command Center · TypeScript · ★19798
+- [Avaiga/taipy](https://github.com/Avaiga/taipy) — Turns Data and AI algorithms into production-ready web applications in no time. · Python · ★19225
+- [tensorflow/tfjs](https://github.com/tensorflow/tfjs) — A WebGL accelerated JavaScript library for training and deploying ML models. · TypeScript · ★19117
+- [lyogavin/airllm](https://github.com/lyogavin/airllm) — AirLLM 70B inference with single 4GB GPU · Jupyter Notebook · ★18374
+- [mnielsen/neural-networks-and-deep-learning](https://github.com/mnielsen/neural-networks-and-deep-learning) — Code samples for my book "Neural Networks and Deep Learning" · Python · ★17678
+- [google-gemini/cookbook](https://github.com/google-gemini/cookbook) — Examples and guides for using the Gemini API · Jupyter Notebook · ★17310
+- [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) — A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API · Python · ★16809
+- [tensorflow/tfjs-models](https://github.com/tensorflow/tfjs-models) — Pretrained models for TensorFlow.js · TypeScript · ★14789
+- [ggml-org/ggml](https://github.com/ggml-org/ggml) — Tensor library for machine learning · C++ · ★14718
+- [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat) — Open-source AI coworker, with memory · TypeScript · ★14680
+- [midday-ai/midday](https://github.com/midday-ai/midday) — Invoicing, Time tracking, File reconciliation, Storage, Financial Overview & your own Assistant made for Freelancers · TypeScript · ★14377
+- [GeeeekExplorer/nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) — Nano vLLM · Python · ★13709
+- [marceloprates/prettymaps](https://github.com/marceloprates/prettymaps) — Draw pretty maps from OpenStreetMap data! Built with osmnx +matplotlib + shapely · Jupyter Notebook · ★12271
+- [ubicloud/ubicloud](https://github.com/ubicloud/ubicloud) — Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services. · Ruby · ★12080
+- [getumbrel/llama-gpt](https://github.com/getumbrel/llama-gpt) — A self-hosted, offline, ChatGPT-like chatbot. Powered by Llama 2. 100% private, with no data leaving your device. New: Code Llama support! · TypeScript · ★10961
+- [MoonshotAI/Kimi-K2](https://github.com/MoonshotAI/Kimi-K2) — Kimi K2 is the large language model series developed by Moonshot AI team · ★10810
+- [twitter/the-algorithm-ml](https://github.com/twitter/the-algorithm-ml) — Source code for Twitter's Recommendation Algorithm · Python · ★10577
+- [facebookresearch/sam3](https://github.com/facebookresearch/sam3) — The repository provides code for running inference and finetuning with the Meta Segment Anything Model 3 (SAM 3), links for downloading the trained model checkpoints, and example notebooks that show how to use the model. · Python · ★10244
+- [jasonppy/VoiceCraft](https://github.com/jasonppy/VoiceCraft) — Zero-Shot Speech Editing and Text-to-Speech in the Wild · Jupyter Notebook · ★8485
+- [ogx-ai/ogx](https://github.com/ogx-ai/ogx) — Open GenAI Stack · Python · ★8390
+- [humanloop/awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) — Curated list of awesome tools, demos, docs for ChatGPT and GPT-3 · ★8215
+- [sweepai/sweep](https://github.com/sweepai/sweep) — Sweep: AI coding assistant for JetBrains · Jupyter Notebook · ★7710
+- [coroot/coroot](https://github.com/coroot/coroot) — Coroot is an open-source observability and APM tool with AI-powered Root Cause Analysis. It combines metrics, logs, traces, continuous profiling, and SLO-based alerting with predefined dashboards and inspections. · Go · ★7664
+- [QuivrHQ/MegaParse](https://github.com/QuivrHQ/MegaParse) — File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx in a format that is ideal for LLMs.  · Python · ★7379
+- [Zipstack/unstract](https://github.com/Zipstack/unstract) — LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows · Python · ★6587
+- [faridrashidi/kaggle-solutions](https://github.com/faridrashidi/kaggle-solutions) — 🏅 Collection of Kaggle Solutions and Ideas 🏅 · Astro · ★6438
+- [timescale/pgai](https://github.com/timescale/pgai) — A suite of tools to develop RAG, semantic search, and other AI applications more easily with PostgreSQL · PLpgSQL · ★5800
+- [potpie-ai/potpie](https://github.com/potpie-ai/potpie) — Spec-driven development for large codebases · Python · ★5407
+- [google-deepmind/gemma](https://github.com/google-deepmind/gemma) — Gemma open-weight LLM library, from Google DeepMind · Python · ★5280
+- [googleapis/python-genai](https://github.com/googleapis/python-genai) — Google Gen AI Python SDK provides an interface for developers to integrate Google's generative models into their Python applications. · Python · ★3745
+- [OvidijusParsiunas/deep-chat](https://github.com/OvidijusParsiunas/deep-chat) — Fully customizable AI chatbot component for your website · TypeScript · ★3619
+- [girafe-ai/ml-course](https://github.com/girafe-ai/ml-course) — Open Machine Learning course · Jupyter Notebook · ★3477
+- [anthropics/claudes-c-compiler](https://github.com/anthropics/claudes-c-compiler) — Claude Opus 4.6 wrote a dependency-free C compiler in Rust, with backends targeting x86 (64- and 32-bit), ARM, and RISC-V, capable of compiling a booting Linux kernel. · Rust · ★2692
+- [pipwerks/PDFObject](https://github.com/pipwerks/PDFObject) — A lightweight JavaScript utility for dynamically embedding PDFs in HTML documents. · JavaScript · ★2497
+- [zasper-io/zasper](https://github.com/zasper-io/zasper) — High Performace IDE for Jupyter Notebooks · TypeScript · ★2323
+- [RezaSi/go-interview-practice](https://github.com/RezaSi/go-interview-practice) — Interactive Go Interview Platform - 30+ coding challenges with instant feedback, AI interview simulation, competitive leaderboards, and automated testing. From beginner to advanced levels with real-world scenarios. · Go · ★2322
+- [tnm/zclaw](https://github.com/tnm/zclaw) — Your personal AI assistant at all-in 888KiB (~35KB in app code). Running on an ESP32. GPIO, cron, custom tools, memory, and more. · C · ★2151
+- [travisvn/openai-edge-tts](https://github.com/travisvn/openai-edge-tts) — Free, high-quality text-to-speech API endpoint to replace OpenAI, Azure, or ElevenLabs · Python · ★1901
+- [evolution-foundation/evo-nexus](https://github.com/evolution-foundation/evo-nexus) — The open source operating system for AI-powered businesses · Python · ★443
+- [T3-Content/claude-blocker](https://github.com/T3-Content/claude-blocker) — — · TypeScript · ★291
+- [xn1cklas/tokenlens](https://github.com/xn1cklas/tokenlens) — Typed model metadata and context/cost utilities that help AI apps answer: Does this fit? What will it cost? Should we compact now? How much budget is left for the next turn? · TypeScript · ★248
+- [AZHenley/Mirror](https://github.com/AZHenley/Mirror) — An LLM-powered programming-by-example programming language. · JavaScript · ★204
+- [ogx-ai/ogx-client-typescript](https://github.com/ogx-ai/ogx-client-typescript) — Typescript library for OGX · TypeScript · ★95
+- [wesbos/ai-webcam](https://github.com/wesbos/ai-webcam) — — · TypeScript · ★87
+- [nandorojo/you2txt](https://github.com/nandorojo/you2txt) — Turn any YouTube video into a txt file for your LLM training. First place in the NVIDIA + Vercel Hackathon 🥇. · TypeScript · ★80
+- [VishwaGauravIn/spiffy](https://github.com/VishwaGauravIn/spiffy) — Aesthtically Pleasing Screenshots ✨ Spiffy converts your boring screenshots into aesthetic and beautiful screenshots. Upto 8K download, Custom & AI Background, Shadows, Corners & more. · JavaScript · ★62
+- [sergenes/runandread-audiobook](https://github.com/sergenes/runandread-audiobook) — 🚀 Open-source project for creating high-quality AI TTS-narrated audiobooks at home using models like Zonos, Kokoro-82M, or services like Deepgram and Eleven Labs. Tested on Apple Silicon M1 (32GB RAM). 📖🎧 · Python · ★58
+- [wcandillon/tfjs](https://github.com/wcandillon/tfjs) — A WebGL accelerated JavaScript library for training and deploying ML models. · ★2
+
+[← back to index](../README.md)

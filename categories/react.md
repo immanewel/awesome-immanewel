@@ -1,0 +1,230 @@
+# React (incl. Next.js, Remix, hooks, state, forms)
+
+_222 repos · sorted by stars desc_
+
+[← back to index](../README.md)
+
+- [facebook/react](https://github.com/facebook/react) — The library for web and native user interfaces. · JavaScript · ★245308
+- [vercel/next.js](https://github.com/vercel/next.js) — The React Framework · JavaScript · ★139594
+- [react/create-react-app](https://github.com/react/create-react-app) — Set up a modern web app by running one command. · JavaScript · ★103377
+- [ant-design/ant-design](https://github.com/ant-design/ant-design) — An enterprise-class UI design language and React UI library · TypeScript · ★98168
+- [realworld-apps/realworld](https://github.com/realworld-apps/realworld) — "The mother of all demo apps" — Exemplary fullstack Medium.com clone powered by React, Angular, Node, Django, and many more · TypeScript · ★83491
+- [enaqx/awesome-react](https://github.com/enaqx/awesome-react) — A collection of awesome things regarding React ecosystem · ★73446
+- [pmndrs/zustand](https://github.com/pmndrs/zustand) — 🐻 Bear necessities for state management in React · TypeScript · ★58140
+- [remix-run/react-router](https://github.com/remix-run/react-router) — Declarative routing for React · TypeScript · ★56441
+- [TanStack/query](https://github.com/TanStack/query) — 🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query. · TypeScript · ★49525
+- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) — 🎥      Make videos programmatically with React · TypeScript · ★48319
+- [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components) — Curated List of React Components & Libraries. · ★47670
+- [typescript-cheatsheets/react](https://github.com/typescript-cheatsheets/react) — Cheatsheets for experienced React developers getting started with TypeScript · TypeScript · ★47062
+- [streamich/react-use](https://github.com/streamich/react-use) — React Hooks — 👍 · TypeScript · ★43983
+- [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) — Full stack, modern web application template. Using FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS and more. · TypeScript · ★43386
+- [payloadcms/payload](https://github.com/payloadcms/payload) — Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless CMS or for building powerful applications. · TypeScript · ★42659
+- [vadimdemedes/ink](https://github.com/vadimdemedes/ink) — 🌈 React for interactive command-line apps · TypeScript · ★38605
+- [amruthpillai/reactive-resume](https://github.com/amruthpillai/reactive-resume) — A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! · TypeScript · ★38035
+- [refinedev/refine](https://github.com/refinedev/refine) — A React Framework for building  internal tools, admin panels, dashboards & B2B apps with unmatched flexibility. · TypeScript · ★34799
+- [atlassian/react-beautiful-dnd](https://github.com/atlassian/react-beautiful-dnd) — Beautiful and accessible drag and drop for lists with React · JavaScript · ★33997
+- [remix-run/remix](https://github.com/remix-run/remix) — Build Better Websites. Create modern, resilient user experiences with web fundamentals. · TypeScript · ★32990
+- [vercel/swr](https://github.com/vercel/swr) — React Hooks for Data Fetching · TypeScript · ★32399
+- [motiondivision/motion](https://github.com/motiondivision/motion) — A modern animation library for React and JavaScript · TypeScript · ★32122
+- [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) — The Frontend Stack for Agents & Generative UI. React + Angular.  Makers of the AG-UI Protocol · TypeScript · ★31825
+- [mantinedev/mantine](https://github.com/mantinedev/mantine) — A fully featured React components library · TypeScript · ★31186
+- [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) — 🇨🇭 A React renderer for Three.js · TypeScript · ★30942
+- [heroui-inc/heroui](https://github.com/heroui-inc/heroui) — 🚀 Beautiful, fast and modern React UI library. (Previously NextUI) · MDX · ★29435
+- [pmndrs/react-spring](https://github.com/pmndrs/react-spring) — ✌️ A spring physics based React animation library · TypeScript · ★29097
+- [TanStack/table](https://github.com/TanStack/table) — 🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table · TypeScript · ★28039
+- [Asabeneh/30-Days-Of-React](https://github.com/Asabeneh/30-Days-Of-React) — 30 Days of  React challenge is a step by step guide to learn React in 30 days.  These videos may help too: https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw · JavaScript · ★27401
+- [recharts/recharts](https://github.com/recharts/recharts) — Redefined chart library built with React and D3 · TypeScript · ★27179
+- [bvaughn/react-virtualized](https://github.com/bvaughn/react-virtualized) — React components for efficiently rendering large lists and tabular data · JavaScript · ★27070
+- [marmelab/react-admin](https://github.com/marmelab/react-admin) — A frontend Framework for single-page applications on top of REST/GraphQL APIs, using TypeScript, React and Material Design · TypeScript · ★26743
+- [onlook-dev/onlook](https://github.com/onlook-dev/onlook) — The Cursor for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your React App with AI · TypeScript · ★25845
+- [vercel/ai](https://github.com/vercel/ai) — The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents  · TypeScript · ★24521
+- [jquense/yup](https://github.com/jquense/yup) — Dead simple Object schema validation · TypeScript · ★23681
+- [chenglou/react-motion](https://github.com/chenglou/react-motion) — A spring that solves your animation problems. · JavaScript · ★21929
+- [handsontable/handsontable](https://github.com/handsontable/handsontable) — JavaScript Data Grid / Data Table with a Spreadsheet Look & Feel. Works with React, Angular, and Vue. Supported by the Handsontable team ⚡ · JavaScript · ★21907
+- [palantir/blueprint](https://github.com/palantir/blueprint) — A React-based UI toolkit for the web · TypeScript · ★21778
+- [aidenybai/react-scan](https://github.com/aidenybai/react-scan) — Scan and fix React performance issues · TypeScript · ★21321
+- [hapijs/joi](https://github.com/hapijs/joi) — The most powerful data validation library for JS · JavaScript · ★21195
+- [pmndrs/jotai](https://github.com/pmndrs/jotai) — 👻 Primitive and flexible state management for React · TypeScript · ★21177
+- [apollographql/apollo-client](https://github.com/apollographql/apollo-client) — The industry-leading GraphQL client for TypeScript, JavaScript, React, Vue, Angular, and more. Apollo Client delivers powerful caching, intuitive APIs, and comprehensive developer tools to accelerate your app development. · TypeScript · ★19716
+- [testing-library/react-testing-library](https://github.com/testing-library/react-testing-library) — 🐐 Simple and complete React DOM testing utilities that encourage good testing practices. · JavaScript · ★19594
+- [facebookexperimental/Recoil](https://github.com/facebookexperimental/Recoil) — Recoil is an experimental state management library for React apps. It provides several capabilities that are difficult to achieve with React alone, while being compatible with the newest features of React. · JavaScript · ★19473
+- [resend/react-email](https://github.com/resend/react-email) — 💌 Build and send emails using React · TypeScript · ★19252
+- [adam-golab/react-developer-roadmap](https://github.com/adam-golab/react-developer-roadmap) — Roadmap to becoming a React developer · JavaScript · ★18938
+- [alibaba/ice](https://github.com/alibaba/ice) — 🚀 ice.js: The Progressive App Framework Based On React（基于 React 的渐进式应用框架） · TypeScript · ★18627
+- [wasp-lang/wasp](https://github.com/wasp-lang/wasp) — The batteries-included full-stack framework for the AI era. Develop JS/TS web apps (React, Node.js, and Prisma) using declarative code that abstracts away complex full-stack features like auth, background jobs, RPC, email sending, end-to-end type safety, single-command deployment, and more. · TypeScript · ★18365
+- [aidenybai/million](https://github.com/aidenybai/million) — Optimizing compiler for React · TypeScript · ★17571
+- [vasanthk/react-bits](https://github.com/vasanthk/react-bits) — ✨ React patterns, techniques, tips and tricks ✨ · ★17412
+- [tremorlabs/tremor-npm](https://github.com/tremorlabs/tremor-npm) — React components to build charts and dashboards · TypeScript · ★16472
+- [umijs/umi](https://github.com/umijs/umi) — A framework in react community ✨ · TypeScript · ★16028
+- [nextjs/saas-starter](https://github.com/nextjs/saas-starter) — Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui. · TypeScript · ★15832
+- [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) — A React component for building Web forms from JSON Schema. · TypeScript · ★15783
+- [adobe/react-spectrum](https://github.com/adobe/react-spectrum) — A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences. · TypeScript · ★15131
+- [TanStack/router](https://github.com/TanStack/router) — 🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more). · TypeScript · ★14514
+- [plouc/nivo](https://github.com/plouc/nivo) — nivo provides a rich set of dataviz components, built on top of the awesome d3 and React libraries · TypeScript · ★14034
+- [BuilderIO/mitosis](https://github.com/BuilderIO/mitosis) — Write components once, run everywhere. Compiles to React, Vue, Qwik, Solid, Angular, Svelte, and more.  · TypeScript · ★13837
+- [formkit/auto-animate](https://github.com/formkit/auto-animate) — A zero-config, drop-in animation utility that adds smooth transitions to your web app. You can use it with React, Vue, or any other JavaScript application. · TypeScript · ★13825
+- [krasimir/react-in-patterns](https://github.com/krasimir/react-in-patterns) — A free book that talks about design patterns/techniques used while developing with React. · JavaScript · ★13582
+- [puckeditor/puck](https://github.com/puckeditor/puck) — The visual editor for React. · TypeScript · ★12733
+- [emilkowalski/sonner](https://github.com/emilkowalski/sonner) — An opinionated toast component for React. · TypeScript · ★12435
+- [segmentio/evergreen](https://github.com/segmentio/evergreen) — 🌲 Evergreen React UI Framework by Segment · JavaScript · ★12426
+- [fuma-nama/fumadocs](https://github.com/fuma-nama/fumadocs) — The beautiful & flexible React.js docs framework. · TypeScript · ★12013
+- [petehunt/react-howto](https://github.com/petehunt/react-howto) — Your guide to the (sometimes overwhelming!) React ecosystem. · ★11541
+- [uidotdev/usehooks](https://github.com/uidotdev/usehooks) — A collection of modern, server-safe React hooks – from the ui.dev team · MDX · ★11487
+- [FormidableLabs/victory](https://github.com/FormidableLabs/victory) — A collection of composable React components for building interactive data visualizations · TypeScript · ★11238
+- [gregberge/svgr](https://github.com/gregberge/svgr) — Transform SVGs into React components 🦁 · TypeScript · ★11035
+- [timolins/react-hot-toast](https://github.com/timolins/react-hot-toast) — Smoking Hot React Notifications 🔥  · TypeScript · ★10927
+- [reactide/reactide](https://github.com/reactide/reactide) — Reactide is the first dedicated IDE for React web application development. · JavaScript · ★10524
+- [reactjs/react-transition-group](https://github.com/reactjs/react-transition-group) — An easy way to perform animations when a React component enters or leaves the DOM · JavaScript · ★10246
+- [FormidableLabs/spectacle](https://github.com/FormidableLabs/spectacle) — A React-based library for creating sleek presentations using JSX syntax that gives you the ability to live demo your code. · TypeScript · ★10129
+- [keystonejs/keystone](https://github.com/keystonejs/keystone) — The superpowered headless CMS for Node.js — built with GraphQL and React · TypeScript · ★9877
+- [pmndrs/use-gesture](https://github.com/pmndrs/use-gesture) — 👇Bread n butter utility for component-tied mouse/touch gestures in React and Vanilla Javascript. · TypeScript · ★9620
+- [uber/baseweb](https://github.com/uber/baseweb) — A React Component library implementing the Base design language · TypeScript · ★8974
+- [uber/react-vis](https://github.com/uber/react-vis) — Data Visualization Components · JavaScript · ★8786
+- [open-circle/valibot](https://github.com/open-circle/valibot) — The modular and type safe schema library for validating structural data 🤖 · TypeScript · ★8725
+- [rsuite/rsuite](https://github.com/rsuite/rsuite) — 🧱 A suite of React components .   · TypeScript · ★8696
+- [react-cosmos/react-cosmos](https://github.com/react-cosmos/react-cosmos) — Sandbox for developing and testing UI components in isolation · TypeScript · ★8676
+- [react-toolbox/react-toolbox](https://github.com/react-toolbox/react-toolbox) — A set of React components implementing Google's Material Design specification with the power of CSS Modules · JavaScript · ★8620
+- [antonioru/beautiful-react-hooks](https://github.com/antonioru/beautiful-react-hooks) — 🔥 A collection of beautiful and (hopefully) useful React hooks to speed-up your components and hooks development 🔥 · JavaScript · ★8357
+- [remix-run/history](https://github.com/remix-run/history) — Manage session history with JavaScript · JavaScript · ★8321
+- [primefaces/primereact](https://github.com/primefaces/primereact) — The Most Complete React UI Component Library · CSS · ★8306
+- [cloudflare/vinext](https://github.com/cloudflare/vinext) — Vite plugin that reimplements the Next.js API surface — deploy anywhere · TypeScript · ★8106
+- [bvaughn/react-error-boundary](https://github.com/bvaughn/react-error-boundary) — Simple reusable React error boundary component · TypeScript · ★7940
+- [rebassjs/rebass](https://github.com/rebassjs/rebass) — :atom_symbol: React primitive UI components built with styled-system. · JavaScript · ★7901
+- [molefrog/wouter](https://github.com/molefrog/wouter) — 🥢 A minimalist-friendly ~2.2KB routing for React and Preact · TypeScript · ★7837
+- [juliencrn/usehooks-ts](https://github.com/juliencrn/usehooks-ts) — React hook library, ready to use, written in Typescript. · TypeScript · ★7822
+- [reactjs/react-modal](https://github.com/reactjs/react-modal) — Accessible modal dialog component for React · JavaScript · ★7409
+- [reactchartjs/react-chartjs-2](https://github.com/reactchartjs/react-chartjs-2) — React components for Chart.js, the most popular charting library · TypeScript · ★6929
+- [Bogdan-Lyashenko/Under-the-hood-ReactJS](https://github.com/Bogdan-Lyashenko/Under-the-hood-ReactJS) — Entire React code base explanation by visual block schemes (Stack version)  · JavaScript · ★6777
+- [wakujs/waku](https://github.com/wakujs/waku) — ⛩️ The minimal React framework · TypeScript · ★6310
+- [alibaba/BizCharts](https://github.com/alibaba/BizCharts) — Powerful data visualization library based on G2 and React. · TypeScript · ★6195
+- [Shopify/polaris-react](https://github.com/Shopify/polaris-react) — Shopify's Polaris Design System - React implementation (Deprecated) · TypeScript · ★6165
+- [reach/reach-ui](https://github.com/reach/reach-ui) — The Accessible Foundation for React Apps and Design Systems · TypeScript · ★5977
+- [pmndrs/leva](https://github.com/pmndrs/leva) — 🌋 React-first components GUI · TypeScript · ★5955
+- [pmndrs/gltfjsx](https://github.com/pmndrs/gltfjsx) — 🎮 Turns GLTFs into JSX components · JavaScript · ★5798
+- [Uniswap/web3-react](https://github.com/Uniswap/web3-react) — A simple, maximally extensible, dependency minimized framework for building modern Ethereum dApps · TypeScript · ★5689
+- [insin/nwb](https://github.com/insin/nwb) — A toolkit for React, Preact, Inferno & vanilla JS apps, React libraries and other npm modules for the web, with no configuration (until you need it) · JavaScript · ★5544
+- [system-ui/theme-ui](https://github.com/system-ui/theme-ui) — Build consistent, themeable React apps based on constraint-based design principles · TypeScript · ★5399
+- [glideapps/glide-data-grid](https://github.com/glideapps/glide-data-grid) — 🚀 Glide Data Grid is a no compromise, outrageously fast react data grid with rich rendering, first class accessibility, and full TypeScript support. · TypeScript · ★5204
+- [unlayer/react-email-editor](https://github.com/unlayer/react-email-editor) — Drag-n-Drop Email Editor Component for React.js · TypeScript · ★5130
+- [Chalarangelo/30-seconds-of-react](https://github.com/Chalarangelo/30-seconds-of-react) — Short React code snippets for all your development needs · JavaScript · ★5088
+- [web-infra-dev/modern.js](https://github.com/web-infra-dev/modern.js) — A progressive web framework based on React and Rsbuild. · TypeScript · ★5013
+- [coreui/coreui-free-react-admin-template](https://github.com/coreui/coreui-free-react-admin-template) — Free React Admin & Dashboard Template Built for AI-Assisted Development · JavaScript · ★4932
+- [Jonghakseo/chrome-extension-boilerplate-react-vite](https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite) — Chrome Extension Boilerplate with React + Vite + Typescript · TypeScript · ★4895
+- [react-syntax-highlighter/react-syntax-highlighter](https://github.com/react-syntax-highlighter/react-syntax-highlighter) — syntax highlighting component for react with prismjs or highlightjs ast using inline styles · JavaScript · ★4662
+- [kay-is/react-from-zero](https://github.com/kay-is/react-from-zero) — A simple (99% ES2015 less) tutorial for React · HTML · ★4595
+- [onejs/one](https://github.com/onejs/one) — ❶ One is a new React framework - target web and native with a single Vite plugin and fully shared code, so you can ship cross-platform nearly as easy as single-platform. · TypeScript · ★4470
+- [zpao/qrcode.react](https://github.com/zpao/qrcode.react) — A <QRCode/> component for use with React. · TypeScript · ★4260
+- [prabhuignoto/react-chrono](https://github.com/prabhuignoto/react-chrono) — Modern Timeline Component for React · TypeScript · ★4186
+- [0wczar/airframe-react](https://github.com/0wczar/airframe-react) — Free Open Source High Quality Dashboard based on Bootstrap 4 & React 16: https://airframe-react-lime.vercel.app · JavaScript · ★3988
+- [tyroprogrammer/learn-react-app](https://github.com/tyroprogrammer/learn-react-app) — Application that will help you learn React fundamentals. Install this application locally - there's tutorial, code snippets and exercises. The main objective of this project is to help you get off the ground with React! · JavaScript · ★3839
+- [bknd-io/bknd](https://github.com/bknd-io/bknd) — Lightweight Firebase/Supabase alternative built to run anywhere — incl. Next.js, React Router, Astro, Cloudflare, Bun, Node, AWS Lambda & more. · TypeScript · ★3727
+- [jameskerr/react-arborist](https://github.com/jameskerr/react-arborist) — The complete tree view component for React · TypeScript · ★3649
+- [mikechau/react-primer-draft](https://github.com/mikechau/react-primer-draft) — A primer for building web applications with React. · ★3626
+- [MarsX-dev/floatui](https://github.com/MarsX-dev/floatui) — Beautiful and responsive UI components and templates for React and Vue (soon) with Tailwind CSS. · MDX · ★3572
+- [facebook/react-strict-dom](https://github.com/facebook/react-strict-dom) — React Strict DOM (RSD) standardizes the development of styled React components for web and native. · JavaScript · ★3511
+- [mbrn/material-table](https://github.com/mbrn/material-table) — Datatable for React based on material-ui's table with additional features · JavaScript · ★3492
+- [alexgurr/react-coding-challenges](https://github.com/alexgurr/react-coding-challenges) — A series of ReactJS coding challenges with a variety of difficulties.  · SCSS · ★3432
+- [arkency/reactjs_koans](https://github.com/arkency/reactjs_koans) — Learn basics of React.js making the tests pass · JavaScript · ★3219
+- [TanStack/react-charts](https://github.com/TanStack/react-charts) — ⚛️ Simple, immersive & interactive charts for React · HTML · ★3148
+- [remix-project-org/remix-project](https://github.com/remix-project-org/remix-project) — Remix is a browser-based compiler and IDE that enables users to build Ethereum contracts with Solidity language and to debug transactions. · TypeScript · ★2980
+- [exhibitionist-digital/ultra](https://github.com/exhibitionist-digital/ultra) — Zero-Legacy Deno/React Suspense SSR Framework · TypeScript · ★2955
+- [pmndrs/use-cannon](https://github.com/pmndrs/use-cannon) — 👋💣 physics based hooks for @react-three/fiber · TypeScript · ★2948
+- [elizabetdev/react-kawaii](https://github.com/elizabetdev/react-kawaii) — Cute SVG React Components · TypeScript · ★2948
+- [tajo/ladle](https://github.com/tajo/ladle) — 🥄 Develop, test and document your React story components faster. · TypeScript · ★2940
+- [horizon-ui/horizon-ui-chakra](https://github.com/horizon-ui/horizon-ui-chakra) — Horizon UI JavaScript ⭐️ The trendiest & innovative Open Source Admin Template for Chakra UI & React! · JavaScript · ★2866
+- [cruip/tailwind-dashboard-template](https://github.com/cruip/tailwind-dashboard-template) — Mosaic Lite is a free admin dashboard template built on top of Tailwind CSS and fully coded in React. Made by · JavaScript · ★2800
+- [anysphere/priompt](https://github.com/anysphere/priompt) — Prompt design using JSX. · TypeScript · ★2793
+- [rnosov/react-reveal](https://github.com/rnosov/react-reveal) — Easily add reveal on scroll animations to your React app · JavaScript · ★2730
+- [adrianhajdin/healthcare](https://github.com/adrianhajdin/healthcare) — Build a healthcare platform that streamlines patient registration, appointment scheduling, and medical records, and learn to implement complex forms and SMS notifications. · TypeScript · ★2679
+- [react-pdf-viewer/react-pdf-viewer](https://github.com/react-pdf-viewer/react-pdf-viewer) — A React component to view a PDF document · TypeScript · ★2611
+- [maisano/react-router-transition](https://github.com/maisano/react-router-transition) — painless transitions built for react-router, powered by react-motion · JavaScript · ★2585
+- [Atyantik/react-pwa](https://github.com/Atyantik/react-pwa) — An upgradable boilerplate for Progressive web applications (PWA) with server side rendering, build with SEO in mind and achieving max page speed and optimized user experience. · TypeScript · ★2558
+- [edmundhung/conform](https://github.com/edmundhung/conform) — Progressively enhance HTML forms with React. Build resilient, type-safe forms with no hassle using web standards. · TypeScript · ★2555
+- [ingram-projects/animxyz](https://github.com/ingram-projects/animxyz) — The first truly composable CSS animation library. Built for Vue, React, SCSS, and CSS, AnimXYZ will bring your website to life. · SCSS · ★2497
+- [lahmatiy/react-render-tracker](https://github.com/lahmatiy/react-render-tracker) — React render tracker – a tool to discover performance issues related to unintentional re-renders and unmounts · TypeScript · ★2402
+- [sergiodxa/remix-utils](https://github.com/sergiodxa/remix-utils) — A set of utility functions and types to use with Remix.run · TypeScript · ★2378
+- [remix-project-org/remix-ide](https://github.com/remix-project-org/remix-ide) — Documentation for Remix IDE · ★2344
+- [mlaursen/react-md](https://github.com/mlaursen/react-md) — React material design - An accessible React component library built from the Material Design guidelines in Sass · TypeScript · ★2329
+- [tabler/tabler-react](https://github.com/tabler/tabler-react) — React components and demo for the Tabler UI theme. · CSS · ★2304
+- [react-hook-form/resolvers](https://github.com/react-hook-form/resolvers) — 📋 Validation resolvers: Yup, Zod, Superstruct, Joi, Vest, Class Validator, io-ts, Nope, computed-types, typanion, Ajv, TypeBox, ArkType, Valibot, effect-ts, VineJS and Standard Schema · TypeScript · ★2242
+- [deepsweet/hocs](https://github.com/deepsweet/hocs) — :bento: Higher-Order Components for React · JavaScript · ★2053
+- [atlassian-labs/compiled](https://github.com/atlassian-labs/compiled) — A familiar and performant compile time CSS-in-JS library for React. · TypeScript · ★2048
+- [anthonyjgrove/react-google-login](https://github.com/anthonyjgrove/react-google-login) — A React Google Login Component · JavaScript · ★1834
+- [belgattitude/nextjs-monorepo-example](https://github.com/belgattitude/nextjs-monorepo-example) — Collection of monorepo tips & tricks  · TypeScript · ★1803
+- [aweary/react-copy-write](https://github.com/aweary/react-copy-write) — ✍️ Immutable state with a mutable API  · JavaScript · ★1776
+- [BearStudio/start-ui-web](https://github.com/BearStudio/start-ui-web) — 🚀 Start UI [web] is an opinionated UI starter from the 🐻 BearStudio Team with ⚙️ Node.js, 🟦 TypeScript, ⚛️ React, 📦 TanStack Start, 💨 Tailwind CSS, 🧩 shadcn/ui, 📋 React Hook Form, 🔌 oRPC, 🛠 Prisma, 🔐 Better Auth, 📚 Storybook, 🧪 Vitest, 🎭 Playwright · TypeScript · ★1731
+- [kutlugsahin/react-smooth-dnd](https://github.com/kutlugsahin/react-smooth-dnd) — react wrapper components for smooth-dnd · TypeScript · ★1721
+- [rakannimer/react-google-charts](https://github.com/rakannimer/react-google-charts) — A thin, typed, React wrapper over Google Charts Visualization and Charts API. · TypeScript · ★1718
+- [airbnb/rheostat](https://github.com/airbnb/rheostat) — Rheostat is a www, mobile, and accessible slider component built with React · JavaScript · ★1689
+- [redwoodjs/sdk](https://github.com/redwoodjs/sdk) — A simple framework for humans Server-first React, running on the Cloudflare platform. Simple to build. Easy to maintain. · TypeScript · ★1649
+- [typicode/mistcss](https://github.com/typicode/mistcss) — Create visual components for React without JavaScript or TypeScript.  Leverage native HTML and CSS. It's an alternative to CSS-in-JS and CSS modules. · JavaScript · ★1619
+- [Wulf/create-rust-app](https://github.com/Wulf/create-rust-app) — Set up a modern rust+react web app by running one command.  · Rust · ★1604
+- [iddan/react-spreadsheet](https://github.com/iddan/react-spreadsheet) — Simple, customizable yet performant spreadsheet for React · TypeScript · ★1592
+- [reactplay/react-play](https://github.com/reactplay/react-play) — react-play is an opensource platform that helps you learn ReactJS faster with hands-on practice model. It is a collection of projects that you can use to learn ReactJS. · JavaScript · ★1576
+- [beekai-oss/little-state-machine](https://github.com/beekai-oss/little-state-machine) — 📠 React custom hook for persist state management · TypeScript · ★1540
+- [reduction-admin/react-reduction](https://github.com/reduction-admin/react-reduction) — React Reduction - Free Admin Template Built with React and Bootstrap4 · JavaScript · ★1523
+- [nitin42/redocx](https://github.com/nitin42/redocx) — 📄  Create word documents with React · JavaScript · ★1434
+- [splinetool/react-spline](https://github.com/splinetool/react-spline) — React component for Spline scenes. · TypeScript · ★1407
+- [latentcat/uvcanvas](https://github.com/latentcat/uvcanvas) — An React.js component library for beautifully shaded canvas https://uvcanvas.com · TypeScript · ★1366
+- [ohansemmanuel/react-hooks-cheatsheet](https://github.com/ohansemmanuel/react-hooks-cheatsheet) — 🦖 React hooks cheatsheet with live editable examples  · JavaScript · ★1320
+- [maslianok/react-resize-detector](https://github.com/maslianok/react-resize-detector) — A Cross-Browser, Event-based, Element Resize Detection for React · TypeScript · ★1302
+- [JohnBra/vite-web-extension](https://github.com/JohnBra/vite-web-extension) — Web extension template to build Chrome and Firefox extensions quickly. Setup with React 19, Typescript and TailwindCSS · TypeScript · ★1205
+- [awesome-reveal/react-awesome-reveal](https://github.com/awesome-reveal/react-awesome-reveal) — React components to add reveal animations using the Intersection Observer API and CSS Animations. · TypeScript · ★1190
+- [pmndrs/its-fine](https://github.com/pmndrs/its-fine) — 🐶🔥 A collection of escape hatches for React. · TypeScript · ★1182
+- [adrianhajdin/zoom-clone](https://github.com/adrianhajdin/zoom-clone) — Learn to develop a professional enterprise-ready video conferencing app in hours using Next.js 14, Stream, and Tailwind CSS. · TypeScript · ★1152
+- [kettanaito/atomic-layout](https://github.com/kettanaito/atomic-layout) — Build declarative, responsive layouts in React using CSS Grid. · TypeScript · ★1138
+- [primefaces/sakai-react](https://github.com/primefaces/sakai-react) — Free React Admin Template  · CSS · ★1005
+- [pmndrs/react-nil](https://github.com/pmndrs/react-nil) — ⃝ A react null renderer · TypeScript · ★997
+- [themesberg/volt-react-dashboard](https://github.com/themesberg/volt-react-dashboard) — Free and open source React.js admin dashboard template and UI library based on Bootstrap 5 · JavaScript · ★996
+- [remix-run/blues-stack](https://github.com/remix-run/blues-stack) — The Remix Stack for deploying to Fly with PostgreSQL, authentication, testing, linting, formatting, etc. · TypeScript · ★972
+- [kiliman/remix-flat-routes](https://github.com/kiliman/remix-flat-routes) — Remix package to define routes using the flat-routes convention · TypeScript · ★817
+- [stackblitz-labs/use-stick-to-bottom](https://github.com/stackblitz-labs/use-stick-to-bottom) — A lightweight React Hook intended mainly for AI chat applications, for smoothly sticking to bottom of messages · TypeScript · ★738
+- [sergeyleschev/react-custom-hooks](https://github.com/sergeyleschev/react-custom-hooks) — React Custom Hooks @ S.Leschev: useArray useAsync useClickOutside useCookie useCopyToClipboard useDarkMode useDebounce useDebugInformation useDeepCompareEffect useEffectOnce useEventListener useFetch useGeolocation useHover useLongPress useMediaQuery useOnlineStatus useOnScreen usePrevious useRenderCount useScript etc. · JavaScript · ★654
+- [AKAspanion/ui-neumorphism](https://github.com/AKAspanion/ui-neumorphism) — 📕 React component library designed on the "new skeuomorphism" or "neumorphism" UI/UX trend.  · JavaScript · ★650
+- [remix-run/react-router-templates](https://github.com/remix-run/react-router-templates) — — · TypeScript · ★644
+- [tatethurston/nextjs-routes](https://github.com/tatethurston/nextjs-routes) — Type safe routing for Next.js · TypeScript · ★630
+- [jossmac/react-scrolllock](https://github.com/jossmac/react-scrolllock) — 🔒 Prevent scroll on the <body /> · JavaScript · ★467
+- [wcandillon/remotion-fireship](https://github.com/wcandillon/remotion-fireship) — Fireship video made with React · TypeScript · ★466
+- [mirayatech/excalidraw-clone](https://github.com/mirayatech/excalidraw-clone) — 🥷 Excalidraw clone built with React and TypeScript. · TypeScript · ★452
+- [creativetimofficial/argon-dashboard-react](https://github.com/creativetimofficial/argon-dashboard-react) — React version of Argon Dashboard · CSS · ★450
+- [kciter/react-barcode](https://github.com/kciter/react-barcode) — A <Barcode/> component for use with React. · Makefile · ★447
+- [BearStudio/formiz](https://github.com/BearStudio/formiz) — 🐜   React forms with ease! Composable, headless & with built-in multi steps · TypeScript · ★405
+- [kentcdodds/advanced-remix](https://github.com/kentcdodds/advanced-remix) — — · TypeScript · ★403
+- [MacKentoch/react-director-admin-template](https://github.com/MacKentoch/react-director-admin-template) — ReactJS version of Director Responsive Admin Template Free · HTML · ★346
+- [greensock/react](https://github.com/greensock/react) — Tools for using GSAP in React, like useGSAP() which is a drop-in replacement for useLayoutEffect()/useEffect() · JavaScript · ★331
+- [BootstrapDash/StarAdmin-Free-React-Admin-Template](https://github.com/BootstrapDash/StarAdmin-Free-React-Admin-Template) — Free React version of Star Admin · JavaScript · ★275
+- [jacobparis/underkill-stack](https://github.com/jacobparis/underkill-stack) — A react router 7 stack for simple projects · TypeScript · ★268
+- [Doist/reactist](https://github.com/Doist/reactist) — Open source React components made with ❤️ by Doist. · TypeScript · ★261
+- [FrontendMasters/remix-fundamentals](https://github.com/FrontendMasters/remix-fundamentals) — Remix enables you to build fantastic user experiences for the web and feel happy with the code that got you there. Get a jumpstart on Remix with this workshop. · TypeScript · ★260
+- [heysafronov/square-react-dashboard](https://github.com/heysafronov/square-react-dashboard) — [2018] React Dashboard Template built with TypeScript · TypeScript · ★239
+- [creativetimofficial/paper-dashboard-react](https://github.com/creativetimofficial/paper-dashboard-react) — — · CSS · ★222
+- [remix-run/react-router-website](https://github.com/remix-run/react-router-website) — The React Router website · TypeScript · ★199
+- [FrontendMasters/advanced-remix](https://github.com/FrontendMasters/advanced-remix) — Remix enables you to build fantastic user experiences for the web and feel happy with the code that got you there. In this workshop, we'll look at some more advanced use cases when building Remix applications. · TypeScript · ★190
+- [llorentegerman/react-admin-dashboard](https://github.com/llorentegerman/react-admin-dashboard) — Building a UI from scratch, based on a design with ReactJS · JavaScript · ★183
+- [tomasr8/pyjsx](https://github.com/tomasr8/pyjsx) — Write JSX directly in Python · Python · ★174
+- [drawdb-io/drawdb-server](https://github.com/drawdb-io/drawdb-server) — Simple server to handle form submissions via email and gist sharing · TypeScript · ★166
+- [tomcru/holy-loader](https://github.com/tomcru/holy-loader) — Holy Loader is a i18n-ready, lightweight, customizable top loading progress bar component for React / Next.js 13 & Next.js 14. #toploader #top-loader #nextjs-toploader #nprogress #nextjs-progressbar · TypeScript · ★146
+- [rtivital/react-pages-boilerplate](https://github.com/rtivital/react-pages-boilerplate) — Deliver react + react-router application to gh-pages · JavaScript · ★146
+- [flatlogic/one-react-template](https://github.com/flatlogic/one-react-template) — Flatlogic One - React Template and Theme · JavaScript · ★143
+- [trananhtuat/ecommerce-dashboard](https://github.com/trananhtuat/ecommerce-dashboard) — React Admin Dashboard Template · CSS · ★124
+- [kentcdodds/remix-tutorial-walkthrough](https://github.com/kentcdodds/remix-tutorial-walkthrough) — I live streamed working through the Remix Jokes App Tutorial · TypeScript · ★105
+- [beforesemicolon/flatlist-react](https://github.com/beforesemicolon/flatlist-react) — A helpful utility component to handle lists in react like a champ · TypeScript · ★97
+- [imranhsayed/react-pwa-workbox-example](https://github.com/imranhsayed/react-pwa-workbox-example) — react-pwa-workbox-example · JavaScript · ★91
+- [infinite-table/infinite-react](https://github.com/infinite-table/infinite-react) — The modern React DataGrid for building apps — faster · JavaScript · ★87
+- [mjackson/form-data-parser](https://github.com/mjackson/form-data-parser) — A request.formData() wrapper with pluggable file upload handling · TypeScript · ★86
+- [bndynet/admin-template-for-react](https://github.com/bndynet/admin-template-for-react) — :earth_asia: Admin template for React, React Redux, Redux Saga, React Router, i18n and integrated OAuth login · TypeScript · ★84
+- [remix-run/custom-react-router-framework-example](https://github.com/remix-run/custom-react-router-framework-example) — Shows how to integrate React Router into your own bundling and server abstractions · JavaScript · ★81
+- [strlrd-29/next-shadcn-theme-selector](https://github.com/strlrd-29/next-shadcn-theme-selector) — Demo repository showcasing multi theme support in nextjs with shadcn · CSS · ★59
+- [GlobalSport/state-decorator](https://github.com/GlobalSport/state-decorator) — React state management library · TypeScript · ★58
+- [tonightpass/kitchn](https://github.com/tonightpass/kitchn) — @tonightpass delicious React @styled-components · TypeScript · ★55
+- [beforesemicolon/markup](https://github.com/beforesemicolon/markup) — Reactive HTML Templating System · TypeScript · ★47
+- [remotion-dev/template-react-router](https://github.com/remotion-dev/template-react-router) — A Remotion SaaS template with React Router 7 + Remotion Lambda · TypeScript · ★34
+- [beforesemicolon/client-web-storage](https://github.com/beforesemicolon/client-web-storage) — Powerful Web Application Data Storage and State Management Solution. · TypeScript · ★29
+- [giulioz/react-ol-fiber](https://github.com/giulioz/react-ol-fiber) — 🗺️⚛️  A React renderer for OpenLayers · TypeScript · ★25
+- [phongna07/minact](https://github.com/phongna07/minact) — A simple react state management library without a provider · TypeScript · ★13
+- [immanewel/minact](https://github.com/immanewel/minact) — A simple react state management library without a provider · ★1
+- [immanewel/precise-react-store](https://github.com/immanewel/precise-react-store) — — · JavaScript · ★1
+- [satansdeer/react-testing-stream](https://github.com/satansdeer/react-testing-stream) — — · TypeScript · ★1
+- [sghall/react-move]( Beautiful, data-driven animations for React) — React Move  · 6567 · ★https://github.com/sghall/react-move
+
+[← back to index](../README.md)

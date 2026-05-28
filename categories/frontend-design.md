@@ -1,0 +1,82 @@
+# Frontend Design (CSS, UI components, icons & fonts)
+
+_74 repos · sorted by stars desc_
+
+[← back to index](../README.md)
+
+- [twbs/bootstrap](https://github.com/twbs/bootstrap) — The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. · MDX · ★174275
+- [shadcn-ui/ui](https://github.com/shadcn-ui/ui) — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code. · TypeScript · ★115206
+- [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) — A utility-first CSS framework for rapid UI development. · TypeScript · ★95135
+- [tonsky/FiraCode](https://github.com/tonsky/FiraCode) — Free monospaced font with programming ligatures · Clojure · ★81670
+- [bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) — Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more · ★65850
+- [webpack/webpack](https://github.com/webpack/webpack) — A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through "loaders", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff. · JavaScript · ★65749
+- [saadeghi/daisyui](https://github.com/saadeghi/daisyui) — 🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library · Svelte · ★41035
+- [bradtraversy/50projects50days](https://github.com/bradtraversy/50projects50days) — 50+ mini web projects using HTML, CSS & JS · CSS · ★40572
+- [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) — Chakra UI is a component system for building SaaS products with speed ⚡️ · TypeScript · ★40418
+- [Dogfalo/materialize](https://github.com/Dogfalo/materialize) — Materialize, a CSS Framework based on Material Design · JavaScript · ★38875
+- [AllThingsSmitty/css-protips](https://github.com/AllThingsSmitty/css-protips) — ⚡️ A collection of tips to help take your CSS skills pro 🦾 · ★30072
+- [tailwindlabs/headlessui](https://github.com/tailwindlabs/headlessui) — Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS. · TypeScript · ★28584
+- [feathericons/feather](https://github.com/feathericons/feather) — Simply beautiful open-source icons · JavaScript · ★25926
+- [lucide-icons/lucide](https://github.com/lucide-icons/lucide) — Beautiful & consistent icon toolkit made by the community. Open-source project and a fork of Feather Icons. · TypeScript · ★22785
+- [tabler/tabler-icons](https://github.com/tabler/tabler-icons) — A set of over 6000 free MIT-licensed high-quality SVG icons for you to use in your web projects. · JavaScript · ★20805
+- [you-dont-need/You-Dont-Need-JavaScript](https://github.com/you-dont-need/You-Dont-Need-JavaScript) — CSS is powerful, you can do a lot of things without JS. · HTML · ★20532
+- [ionic-team/ionicons](https://github.com/ionic-team/ionicons) — Premium hand-crafted icons built by Ionic, for Ionic apps and web apps everywhere 🌎 · TypeScript · ★18060
+- [carloscuesta/gitmoji](https://github.com/carloscuesta/gitmoji) — An emoji guide for your commit messages. 😜  · TypeScript · ★16754
+- [picocss/pico](https://github.com/picocss/pico) — Minimal CSS Framework for semantic HTML · CSS · ★16620
+- [Chalarangelo/30-seconds-of-css](https://github.com/Chalarangelo/30-seconds-of-css) — Short CSS code snippets for all your development needs · CSS · ★16038
+- [vercel/satori](https://github.com/vercel/satori) — Enlightened library to convert HTML and CSS to SVG · TypeScript · ★13467
+- [markmead/hyperui](https://github.com/markmead/hyperui) — Free Tailwind CSS v4 components for your next project, designed to enhance your web development with the latest features and styles 🚀 · HTML · ★12096
+- [IdreesInc/Monocraft](https://github.com/IdreesInc/Monocraft) — A monospaced programming font inspired by the Minecraft typeface · Python · ★10864
+- [vanilla-extract-css/vanilla-extract](https://github.com/vanilla-extract-css/vanilla-extract) — Zero-runtime Stylesheets-in-TypeScript · TypeScript · ★10371
+- [troxler/awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) — List of awesome CSS frameworks in 2026 · CSS · ★9356
+- [themesberg/flowbite](https://github.com/themesberg/flowbite) — Open-source UI component library and front-end development framework based on Tailwind CSS · HTML · ★9256
+- [stitchesjs/stitches](https://github.com/stitchesjs/stitches) — [Not Actively Maintained] CSS-in-JS with near-zero runtime, SSR, multi-variant support, and a best-in-class developer experience. · JavaScript · ★7789
+- [tailwindlabs/prettier-plugin-tailwindcss](https://github.com/tailwindlabs/prettier-plugin-tailwindcss) — A Prettier plugin for Tailwind CSS that automatically sorts classes based on our recommended class order. · TypeScript · ★7086
+- [airbnb/css](https://github.com/airbnb/css) — A mostly reasonable approach to CSS and Sass. · ★6978
+- [linkedin/css-blocks](https://github.com/linkedin/css-blocks) — High performance, maintainable stylesheets. · TypeScript · ★6300
+- [adamgiebl/neumorphism](https://github.com/adamgiebl/neumorphism) — 🎉 Generate CSS for your Neumorphism designs · JavaScript · ★6092
+- [chakra-ui/panda](https://github.com/chakra-ui/panda) — 🐼 Universal, Type-Safe, CSS-in-JS Framework for Design Systems ⚡️ · TypeScript · ★6067
+- [dcastil/tailwind-merge](https://github.com/dcastil/tailwind-merge) — Merge Tailwind CSS classes without style conflicts · TypeScript · ★5634
+- [l-hammer/You-need-to-know-css](https://github.com/l-hammer/You-need-to-know-css) — 💄CSS tricks for web developers~ · CSS · ★5453
+- [argyleink/open-props](https://github.com/argyleink/open-props) — CSS custom properties to help accelerate adaptive and consistent design. · HTML · ★5392
+- [samdutton/simpl](https://github.com/samdutton/simpl) — Simplest possible examples of HTML, CSS and Javascript: · HTML · ★5193
+- [andybrewer/mvp](https://github.com/andybrewer/mvp) — MVP.css — Minimalist classless CSS stylesheet for HTML elements · HTML · ★5129
+- [kazzkiq/balloon.css](https://github.com/kazzkiq/balloon.css) — Simple tooltips made of pure CSS · CSS · ★5016
+- [kevquirk/simple.css](https://github.com/kevquirk/simple.css) — Simple.css is a CSS template that allows you to make a good looking website really quickly. · HTML · ★4961
+- [AllThingsSmitty/must-watch-css](https://github.com/AllThingsSmitty/must-watch-css) — 🔥 CSS talks you have to see ⚡️ covering CSS Grid, flexbox, custom variables, performance, frameworks, Sass, tools, and more! 🚀 · ★4866
+- [creativetimofficial/material-tailwind](https://github.com/creativetimofficial/material-tailwind) — @material-tailwind is an easy-to-use components library for Tailwind CSS and Material Design. · TypeScript · ★4355
+- [mantinedev/ui.mantine.dev](https://github.com/mantinedev/ui.mantine.dev) — Mantine UI website and components · TypeScript · ★3824
+- [sakofchit/system.css](https://github.com/sakofchit/system.css) — A design system for building retro Apple interfaces · CSS · ★3777
+- [heroui-inc/tailwind-variants](https://github.com/heroui-inc/tailwind-variants) — 🦄 Tailwindcss first-class variant API · TypeScript · ★3253
+- [workos/authkit](https://github.com/workos/authkit) — The world's best login box powered by WorkOS and Radix. · TypeScript · ★3247
+- [box-icons/boxicons](https://github.com/box-icons/boxicons) — High Quality web friendly icons · TypeScript · ★3182
+- [radix-ui/icons](https://github.com/radix-ui/icons) — A crisp set of 15×15 icons designed by the @workos team. · TypeScript · ★2632
+- [Mokshit06/typewind](https://github.com/Mokshit06/typewind) — The safety of Typescript with the magic of Tailwind. · TypeScript · ★2287
+- [sersavan/shadcn-multi-select-component](https://github.com/sersavan/shadcn-multi-select-component) — A multi-select component designed with shadcn/ui · TypeScript · ★2185
+- [GriffinJohnston/ldrs](https://github.com/GriffinJohnston/ldrs) — Modern, minimalist loaders & spinners. Made with CSS, HTML and SVG. https://uiball.com/ldrs · TypeScript · ★2177
+- [csstree/csstree](https://github.com/csstree/csstree) — A tool set for CSS including fast detailed parser, walker, generator and lexer based on W3C specs and browser implementations · JavaScript · ★2104
+- [cloudflare/kumo](https://github.com/cloudflare/kumo) — Cloudflare's component library for building modern web applications. · TypeScript · ★2062
+- [aholachek/animate-css-grid](https://github.com/aholachek/animate-css-grid) — Painless transitions for CSS Grid · TypeScript · ★1396
+- [mmarinovic/tailwindsql](https://github.com/mmarinovic/tailwindsql) — TailwindSQL lets you write SQL queries using Tailwind-style class names. · TypeScript · ★1295
+- [icflorescu/mantine-datatable](https://github.com/icflorescu/mantine-datatable) — The table component for your Mantine data-rich applications, supporting asynchronous data loading, column sorting, custom cell data rendering, context menus, nesting, Gmail-style batch row selection, dark theme, and more. · TypeScript · ★1224
+- [alvaromontoro/almond.css](https://github.com/alvaromontoro/almond.css) — Collection of CSS styles to make simple websites look nicer · JavaScript · ★1169
+- [ObservedObserver/streamlit-shadcn-ui](https://github.com/ObservedObserver/streamlit-shadcn-ui) — Using shadcn-ui components in streamlit · TypeScript · ★1135
+- [Siumauricio/rippleui](https://github.com/Siumauricio/rippleui) — Clean, modern and beautiful Tailwind CSS components. · CSS · ★1043
+- [CRED-CLUB/neopop-web](https://github.com/CRED-CLUB/neopop-web) — NeoPOP components library based on CRED's design system · TypeScript · ★1020
+- [tokenami/tokenami](https://github.com/tokenami/tokenami) — The utility-first CSS lib for type-safe design systems. No runtime injection, no class soup, no bundler required—just predictable styling with atomic CSS variables. · TypeScript · ★1002
+- [primefaces/primeflex](https://github.com/primefaces/primeflex) — PrimeFlex is a lightweight responsive CSS utility library to accompany Prime UI libraries and static webpages as well · JavaScript · ★669
+- [valentinogagliardi/awesome-css-grid](https://github.com/valentinogagliardi/awesome-css-grid) — A curated list of CSS Grid Resources · ★539
+- [roginfarrer/collapsed](https://github.com/roginfarrer/collapsed) — Headless UI for for creating flexible and accessible expand/collapse components in TS/JS. · TypeScript · ★514
+- [stylify/packages](https://github.com/stylify/packages) — 💎 Monorepository for Stylify packages. Stylify uses CSS-like selectors to generate Extremely optimized utility-first CSS dynamically based on what you write 💎. · TypeScript · ★434
+- [zetareticoli/cssui](https://github.com/zetareticoli/cssui) — A collection of interactive UI components in pure CSS · SCSS · ★331
+- [Kuechlin/mantine-data-grid](https://github.com/Kuechlin/mantine-data-grid) — mantine data grid · TypeScript · ★178
+- [pheralb/superui](https://github.com/pheralb/superui) — 🚀 A Tailwindcss component library. · TypeScript · ★152
+- [bruffridge/nasawds](https://github.com/bruffridge/nasawds) — The NASA Web Design System helps NASA build fast, accessible, mobile-friendly websites. · SCSS · ★130
+- [uimini/uimini](https://github.com/uimini/uimini) — Uimini Modern and lightweight CSS framework · SCSS · ★123
+- [beforesemicolon/cwco](https://github.com/beforesemicolon/cwco) — Powerful and Fast Web Component Library with a Simple API · TypeScript · ★58
+- [primefaces/primereact-sass-theme](https://github.com/primefaces/primereact-sass-theme) — PrimeReact Theming with SASS · SCSS · ★45
+- [kitze/extension-twitter-no-views](https://github.com/kitze/extension-twitter-no-views) — Hides the annoying view count on Twitter with CSS · Shell · ★11
+- [abhiprojectz/hashcss](https://github.com/abhiprojectz/hashcss) — HashCSS is one stop place for all your  CSS needs. https://abhiprojectz.hashnode.dev/introducing-hashcss-powerful-tools-for-css-needs · HTML · ★7
+- [nostalgic-css/NES.css]( ファミコン風CSSフレームワーク) — NES-style CSS Framework  · 21744 · ★https://github.com/nostalgic-css/NES.css
+
+[← back to index](../README.md)

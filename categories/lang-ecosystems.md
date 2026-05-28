@@ -1,0 +1,94 @@
+# Language Ecosystems (Rust, Go, Python, C/C++)
+
+_86 repos · sorted by stars desc_
+
+[← back to index](../README.md)
+
+- [public-apis/public-apis](https://github.com/public-apis/public-apis) — A collective list of free APIs · Python · ★437615
+- [torvalds/linux](https://github.com/torvalds/linux) — Linux kernel source tree · C · ★234686
+- [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) — All Algorithms implemented in Python · Python · ★221446
+- [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) — An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. · Rust · ★115113
+- [rust-lang/rust](https://github.com/rust-lang/rust) — Empowering everyone to build reliable and efficient software. · Rust · ★113157
+- [tauri-apps/tauri](https://github.com/tauri-apps/tauri) — Build smaller, faster, and more secure desktop and mobile applications with a web frontend. · Rust · ★107201
+- [nvbn/thefuck](https://github.com/nvbn/thefuck) — Magnificent app which corrects your previous console command. · Python · ★97154
+- [django/django](https://github.com/django/django) — The Web framework for perfectionists with deadlines. · Python · ★87577
+- [nektos/act](https://github.com/nektos/act) — Run your GitHub Actions locally 🚀 · Go · ★70525
+- [bytedance/deer-flow](https://github.com/bytedance/deer-flow) — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. · Python · ★69872
+- [rust-lang/rustlings](https://github.com/rust-lang/rustlings) — :crab: Small exercises to get you used to reading and writing Rust code! · Rust · ★63007
+- [minio/minio](https://github.com/minio/minio) — MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license. · Go · ★61022
+- [gogs/gogs](https://github.com/gogs/gogs) — The painless way to host your own Git service · Go · ★47562
+- [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) — A community-supported supercharged document management system: scan, index and archive all your documents · Python · ★41667
+- [google/leveldb](https://github.com/google/leveldb) — LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values. · C++ · ★39096
+- [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) — qBittorrent BitTorrent client · C++ · ★37808
+- [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) — [EMNLP2025] "LightRAG: Simple and Fast Retrieval-Augmented Generation" · Python · ★35907
+- [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) — DSPy: The framework for programming—not prompting—language models · Python · ★34707
+- [SerenityOS/serenity](https://github.com/SerenityOS/serenity) — The Serenity Operating System 🐞 · C++ · ★33232
+- [yewstack/yew](https://github.com/yewstack/yew) — Rust / Wasm framework for creating reliable and efficient web applications · Rust · ★32656
+- [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) — SeaweedFS is a distributed storage system for object storage (S3), file systems, and Iceberg tables, designed to handle billions of files with O(1) disk access and effortless horizontal scaling. · Go · ★32558
+- [facebook/rocksdb](https://github.com/facebook/rocksdb) — A library that provides an embeddable, persistent key-value store for fast storage. · C++ · ★31711
+- [soxoj/maigret](https://github.com/soxoj/maigret) — 🕵️‍♂️ Collect a dossier on a person by username from 3000+ sites · Python · ★30761
+- [jj-vcs/jj](https://github.com/jj-vcs/jj) — A Git-compatible VCS that is both simple and powerful · Rust · ★29176
+- [reflex-dev/reflex](https://github.com/reflex-dev/reflex) — 🕸️ Web apps in pure Python 🐍 · Python · ★28457
+- [notepad-plus-plus/notepad-plus-plus](https://github.com/notepad-plus-plus/notepad-plus-plus) — Notepad++ official repository · C++ · ★28161
+- [rustfs/rustfs](https://github.com/rustfs/rustfs) — 🚀2.3x faster than MinIO for 4KB object payloads. RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph. · Rust · ★28092
+- [tokio-rs/axum](https://github.com/tokio-rs/axum) — HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity · Rust · ★26067
+- [typesense/typesense](https://github.com/typesense/typesense) — Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences · C++ · ★25899
+- [rwf2/Rocket](https://github.com/rwf2/Rocket) — A web framework for Rust. · Rust · ★25735
+- [nsqio/nsq](https://github.com/nsqio/nsq) — A realtime distributed messaging platform · Go · ★25734
+- [actix/actix-web](https://github.com/actix/actix-web) — Actix Web is a powerful, pragmatic, and extremely fast web framework for Rust. · Rust · ★24649
+- [rome/tools](https://github.com/rome/tools) — Unified developer tools for JavaScript, TypeScript, and the web · Rust · ★23430
+- [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) — Production-grade Rust-native trading engine with deterministic event-driven architecture · Rust · ★23104
+- [slint-ui/slint](https://github.com/slint-ui/slint) — Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps. · Rust · ★22722
+- [cjpais/Handy](https://github.com/cjpais/Handy) — A free, open source, and extensible speech-to-text application that works completely offline. · Rust · ★22579
+- [gofr-dev/gofr](https://github.com/gofr-dev/gofr) — An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability. · Go · ★21423
+- [wasmerio/wasmer](https://github.com/wasmerio/wasmer) — 🚀 Fast, secure, lightweight containers based on WebAssembly · Rust · ★20699
+- [fastapi/typer](https://github.com/fastapi/typer) — Typer, build great CLIs. Easy to code. Based on Python type hints. · Python · ★19482
+- [bytecodealliance/wasmtime](https://github.com/bytecodealliance/wasmtime) — A lightweight WebAssembly runtime that is fast, secure, and standards-compliant · Rust · ★18090
+- [zincsearch/zincsearch](https://github.com/zincsearch/zincsearch) — ZincSearch . A lightweight alternative to elasticsearch that requires minimal resources, written in Go. · Go · ★17832
+- [iii-hq/iii](https://github.com/iii-hq/iii) — Effortlessly compose, extend, and observe every service in real-time for the first time ever. · Rust · ★17095
+- [eythaann/Seelen-UI](https://github.com/eythaann/Seelen-UI) — The Fully Customizable Desktop Environment for Windows 10/11. · Rust · ★16877
+- [apache/arrow](https://github.com/apache/arrow) — Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics · C++ · ★16796
+- [ceph/ceph](https://github.com/ceph/ceph) — Ceph is a distributed object, block, and file storage platform  · C++ · ★16657
+- [rust-lang/rust-analyzer](https://github.com/rust-lang/rust-analyzer) — A Rust compiler front-end for IDEs · Rust · ★16478
+- [Snapchat/Valdi](https://github.com/Snapchat/Valdi) — Valdi is a cross-platform UI framework that delivers native performance without sacrificing developer velocity. · C++ · ★16386
+- [hyperium/hyper](https://github.com/hyperium/hyper) — An HTTP library for Rust · Rust · ★16100
+- [zauberzeug/nicegui](https://github.com/zauberzeug/nicegui) — Create web-based user interfaces with Python. The nice way. · Python · ★15852
+- [rust-lang/cargo](https://github.com/rust-lang/cargo) — The Rust package manager · Rust · ★15024
+- [lynx-family/lynx](https://github.com/lynx-family/lynx) — Empower the Web community and invite more to build across platforms. · C++ · ★14884
+- [coturn/coturn](https://github.com/coturn/coturn) — coturn TURN server project · C · ★14049
+- [microsoft/windows-rs](https://github.com/microsoft/windows-rs) — Rust for Windows · Rust · ★12193
+- [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi) — — · Python · ★12055
+- [PRQL/prql](https://github.com/PRQL/prql) — PRQL is a modern language for transforming data — a simple, powerful, pipelined SQL replacement · Rust · ★10840
+- [screego/server](https://github.com/screego/server) — screen sharing for developers https://screego.net/ · Go · ★10387
+- [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) — PersonaPlex code. · Python · ★9924
+- [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) — Open Source Routing Machine - C++ backend · C++ · ★7750
+- [uber-go/fx](https://github.com/uber-go/fx) — A dependency injection based application framework for Go. · Go · ★7534
+- [tinyauthapp/tinyauth](https://github.com/tinyauthapp/tinyauth) — The tiniest authentication and authorization server you have ever seen. · Go · ★7417
+- [rust-lang/rfcs](https://github.com/rust-lang/rfcs) — RFCs for changes to Rust · Markdown · ★6487
+- [RIOT-OS/RIOT](https://github.com/RIOT-OS/RIOT) — RIOT -  The friendly OS for IoT · C · ★5727
+- [geopy/geopy](https://github.com/geopy/geopy) — Geocoding library for Python. · Python · ★4814
+- [denizsafak/abogen](https://github.com/denizsafak/abogen) — Generate audiobooks from EPUBs, PDFs and text with synchronized captions. · Python · ★4610
+- [microsoft/BioGPT](https://github.com/microsoft/BioGPT) — — · Python · ★4488
+- [googleapis/google-cloud-go](https://github.com/googleapis/google-cloud-go) — Google Cloud Client Libraries for Go. · Go · ★4458
+- [joanrod/star-vector](https://github.com/joanrod/star-vector) — StarVector is a foundation model for SVG generation that transforms vectorization into a code generation task. Using a vision-language modeling architecture, StarVector processes both visual and textual inputs to produce high-quality SVG code with remarkable precision. · Python · ★4433
+- [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) — The to-do app to organize your life. · Go · ★4395
+- [facebook/buck2](https://github.com/facebook/buck2) — Build system, successor to Buck · Rust · ★4348
+- [luigifreda/pyslam](https://github.com/luigifreda/pyslam) — pySLAM is a hybrid Python/C++ Visual SLAM pipeline supporting monocular, stereo, and RGB-D cameras. It provides a broad set of modern local and global feature extractors, multiple loop-closure strategies, a volumetric reconstruction module, integrated depth-prediction models, and semantic segmentation capabilities for enhanced scene understanding. · Python · ★3312
+- [alpa-projects/alpa](https://github.com/alpa-projects/alpa) — Training and serving large-scale neural networks with auto parallelization. · Python · ★3188
+- [google/mangle](https://github.com/google/mangle) — — · Go · ★2979
+- [1Password/typeshare](https://github.com/1Password/typeshare) — Typeshare is the ultimate tool for synchronizing your type definitions between Rust and other languages for seamless FFI. · Rust · ★2947
+- [paypal/junodb](https://github.com/paypal/junodb) — JunoDB is PayPal's home-grown secure, consistent and highly available key-value store providing low, single digit millisecond, latency at any scale. · Go · ★2641
+- [uiua-lang/uiua](https://github.com/uiua-lang/uiua) — A tacit array programming language · Rust · ★2127
+- [mkhorasani/Streamlit-Authenticator](https://github.com/mkhorasani/Streamlit-Authenticator) — A secure authentication module to manage user access in a Streamlit application. · Python · ★2075
+- [OSGeo/PROJ](https://github.com/OSGeo/PROJ) — PROJ - Cartographic Projections and Coordinate Transformations Library · C++ · ★1982
+- [apptainer/apptainer](https://github.com/apptainer/apptainer) — Apptainer: Application containers for Linux · Go · ★1849
+- [heterodb/pg-strom](https://github.com/heterodb/pg-strom) — PG-Strom - Master development repository · C · ★1400
+- [pgRouting/pgrouting](https://github.com/pgRouting/pgrouting) — Repository contains pgRouting library. Development branch is "develop", stable branch is "master" · C++ · ★1399
+- [arnaudmiribel/streamlit-extras](https://github.com/arnaudmiribel/streamlit-extras) — Discover, try, install and share Streamlit re-usable bits we call "extras"! · Python · ★964
+- [wifidog/wifidog-gateway](https://github.com/wifidog/wifidog-gateway) — Repository for the wifidog-gateway captive portal designed for embedded systems · C · ★777
+- [kitojs/kito](https://github.com/kitojs/kito) — 🐺 The high-performance, type-safe and modern TypeScript web framework written in Rust. · TypeScript · ★569
+- [Lethalchip/SpaceChatDB](https://github.com/Lethalchip/SpaceChatDB) — — · Rust · ★170
+- [enrichman/httpgrace](https://github.com/enrichman/httpgrace) — Go `net/http` wrapper with graceful shutdown baked in. · Go · ★152
+- [OSGeo/PROJ-data](https://github.com/OSGeo/PROJ-data) — Repository for proj datum grids (for use by PROJ 7 or later) · Python · ★109
+
+[← back to index](../README.md)
